@@ -21,7 +21,7 @@ SvelteKit application deployed to Cloudflare Workers via `@sveltejs/adapter-clou
   currently registered. Components in this repo are primarily `.c-*` BEM primitives consuming design
   tokens from `lib/styles/tokens.css`, not raw Tailwind utility soup.
 - **Seven-locale URLs (`/zh`, `/zh-TW`, `/en`, `/ja`, `/ko`, `/es`, `/fr`).** The locale list and
-  per-locale metadata (hreflang, `og:locale`, `<html lang>`, Yinyang app path) live in
+  per-locale metadata (hreflang, `og:locale`, `<html lang>`) live in
   `src/lib/i18n/locale-registry.ts` — never hard-code a locale list. Every content URL carries its locale under the
   `[locale=locale]` route segment (matcher: `src/params/locale.ts`). All copy lives in the
   per-locale dictionaries in `src/lib/i18n/dictionaries/` (zh owns `MessageSchema`). The aggregate
@@ -116,7 +116,7 @@ Chromium is not installed (`pnpm exec playwright install chromium`).
   - `components/home/` — `EditorialHero.svelte`, `Chapter.svelte` (narrative scroll primitives).
   - `components/layout/` — `AppShell.svelte`, `Masthead.svelte`, `WorldLayer.svelte`, `WorldCanvas.svelte`, `WorldScene.svelte` (persistent continuous-world underlay), `Footer.svelte` (including Anthropic & Cloudflare credit sponsors strip and horizontal 7-locale bar), `FloatingDock.svelte`.
   - `components/ui/` — `ThemeSwitch`, `MotionSwitch`, `LocaleSwitch`, `ArtifactCta` (`variant: 'outline' | 'filled'`), `ScrollCue`, `TrustedHtml`.
-  - `data/` — `navigation.ts` (primary nav + footer), `sitemap.ts` (URL × lastmod), `site.ts` (canonical origin, official emails, `yinyangAppHref`), `yinyang.ts` (5-tier catalog facts + platform readiness + `buildTierItems`).
+  - `data/` — `navigation.ts` (primary nav + footer), `sitemap.ts` (URL × lastmod), `site.ts` (canonical origin, official emails, single-entry `yinyangAppHref`), `yinyang.ts` (5-tier YinYang catalog facts + platform readiness + `buildTierItems`).
   - `i18n/` — `locale-registry.ts` (locale list + metadata), `dictionaries/` (one typed file per
     locale; zh owns `MessageSchema`, guarded by `dictionaries.test.ts` warm consumer-register & terminology rules), `messages.server.ts` (server-only aggregate), `locale.svelte.ts`
     (`provideI18n`/`useLocale`/`useMessages` context), `locale-path.ts` (prefix stripping, negotiation,

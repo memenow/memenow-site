@@ -5,7 +5,7 @@ import { messages } from './messages.server';
 // Structural key parity is enforced at compile time by `MessageSchema`; these
 // checks cover what types cannot: empty translations, dropped placeholders,
 // markup drift in TrustedHtml legal copy, and scholar-register / terminology
-// discipline aligned with `yinyang-agent-ui/docs/reference/copy-style.html`.
+// discipline aligned with the YinYang product line.
 
 type Entry = { path: string; value: string };
 
@@ -31,7 +31,7 @@ function tagsOf(value: string): string[] {
 
 const BANNED_REGISTER_PATTERNS: ReadonlyArray<{ label: string; regex: RegExp }> = [
 	{ label: 'Exclamation mark', regex: /[!！]/ },
-	{ label: 'Legacy product casing (Yinyang Agent)', regex: /\bYinyang Agent\b/ },
+	{ label: 'Legacy product naming (YinYang Agent / Yinyang Agent)', regex: /\bYin[Yy]ang Agent\b/ },
 	{
 		label: 'Determinism framing',
 		regex: /\b(destiny|fate|destino|destin)\b|命运|命運|運命|운명/i
@@ -39,12 +39,12 @@ const BANNED_REGISTER_PATTERNS: ReadonlyArray<{ label: string; regex: RegExp }> 
 	{
 		label: 'Self-improvement or SaaS hype',
 		regex:
-			/\b(journey|transform your life|manifest|effortless|seamless|empower|supercharge|elevate|AI-powered|cutting-edge|Get started|Learn more|Try it free|Try YinYang Agent Free)\b|旅程|探索之旅|免费体验|免費體驗|voyage|viaje|旅を続け/i
+			/\b(journey|transform your life|manifest|effortless|seamless|empower|supercharge|elevate|AI-powered|cutting-edge|Get started|Learn more|Try it free|Try YinYang Free)\b|旅程|探索之旅|免费体验|免費體驗|voyage|viaje|旅を続け/i
 	},
 	{
 		label: 'Legacy feature naming',
 		regex:
-			/\b(daily prompts|Chart Portrait|Premium Addendum|Weekly Flow|AI Summary)\b|时机周期|时机日历|時機週期|時機日曆/i
+			/\b(daily prompts|Daily Decree|BaZi Library|Basic Credits|Chart Portrait|Premium Addendum|Weekly Flow|AI Summary)\b|每日签|每日籤|八字资料库|八字資料庫|基础积分包|基礎積分包|时机周期|时机日历|時機週期|時機日曆/i
 	},
 	{
 		label: 'Heavy engineering jargon in consumer copy',

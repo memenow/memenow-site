@@ -13,12 +13,7 @@
 		<a class="c-masthead__brand" href={`/${locale()}`} aria-label={common.brandHomeAriaLabel}>
 			<MemenowMark variant="lockup-horizontal" size="sm" eager />
 		</a>
-		<a
-			class="c-masthead__action"
-			href={yinyangAppHref(locale())}
-			target="_blank"
-			rel="noopener noreferrer"
-		>
+		<a class="c-masthead__action" href={yinyangAppHref()} target="_blank" rel="noopener noreferrer">
 			{common.mastheadCta} ↗
 		</a>
 	</div>

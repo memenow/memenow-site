@@ -36,7 +36,7 @@ describe('Footer', () => {
 		expect(colMap.get(zh.common.brand)).toEqual([
 			zh.common.home,
 			zh.common.products,
-			'YinYang Agent',
+			'YinYang',
 			zh.common.company
 		]);
 		expect(colMap.get(zh.common.contact)).toEqual([

@@ -710,8 +710,8 @@
 
 /* ── CJK labels ────────────────────────────────────────
    Han, kana, and Hangul have no case: never uppercase CJK labels (it would
-   only mangle the Latin runs inside them, e.g. "YinYang Agent" → "YINYANG
-   AGENT"), and skip the Latin overline tracking entirely (tokens are already
+   only mangle the Latin runs inside them, e.g. "YinYang" → "YINYANG"),
+   and skip the Latin overline tracking entirely (tokens are already
    zeroed for these languages in tokens.css; `normal` here covers anything not
    token-routed). `:lang(zh)` also matches zh-TW. See DESIGN.md typography:
    "Do not force uppercase onto scripts that have no case." */

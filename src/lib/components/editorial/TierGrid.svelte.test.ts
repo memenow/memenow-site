@@ -4,25 +4,25 @@ import TierGrid, { type TierItem } from './TierGrid.svelte';
 
 const SAMPLE_ITEMS: TierItem[] = [
 	{
-		id: 'dailyDecree',
-		badge: '每日公开',
-		title: '每日签',
+		id: 'freeBase',
+		badge: '基础免费',
+		title: '基础账号',
 		priceLabel: '免费',
-		summary: '取自今日干支的时机信号，无需登录。',
-		features: ['不消耗每月免费解读次数', '随时对照当下节奏'],
-		ctaLabel: '查看今日信号',
-		ctaHref: 'https://yinyang.memenow.xyz/zh'
+		summary: '本命基础报告与日常时序。',
+		features: ['本人基础报告与命主卡', '按个人时区查看今日与 7 日节奏'],
+		ctaLabel: '打开 YinYang',
+		ctaHref: 'https://yinyang.memenow.xyz'
 	},
 	{
-		id: 'fullReport',
-		badge: '单次解锁',
-		title: '完整报告',
-		priceLabel: '$5.99',
-		summary: '针对单张命盘的一次性解锁，附完整推理链。',
-		features: ['四大生活领域完整章节', '深读与可分享命盘画像卡'],
+		id: 'monthlyMember',
+		badge: '按月订阅',
+		title: '月度会员',
+		priceLabel: '$9.69/月',
+		summary: '专题深读、双盘合看与持续对话。',
+		features: ['解锁大运流年与每月 10 次四类专题深读', '每月含 5 份档案额度与双盘合看'],
 		highlight: true,
-		ctaLabel: '解锁完整报告',
-		ctaHref: 'https://yinyang.memenow.xyz/zh/pricing'
+		ctaLabel: '查看月度会员',
+		ctaHref: 'https://yinyang.memenow.xyz'
 	}
 ];
 
@@ -31,16 +31,18 @@ describe('TierGrid', () => {
 		const screen = await render(TierGrid, {
 			props: {
 				items: SAMPLE_ITEMS,
-				disclaimer: '展示价格仅供参考，最终金额以支付时为准。'
+				disclaimer: '最终价格与币种以结算页或应用商店为准。'
 			}
 		});
 
-		await expect.element(screen.getByRole('heading', { name: '每日签' })).toBeInTheDocument();
-		await expect.element(screen.getByRole('heading', { name: '完整报告' })).toBeInTheDocument();
-		await expect.element(screen.getByText('$5.99')).toBeInTheDocument();
-		await expect.element(screen.getByText('四大生活领域完整章节')).toBeInTheDocument();
+		await expect.element(screen.getByRole('heading', { name: '基础账号' })).toBeInTheDocument();
+		await expect.element(screen.getByRole('heading', { name: '月度会员' })).toBeInTheDocument();
+		await expect.element(screen.getByText('$9.69/月')).toBeInTheDocument();
 		await expect
-			.element(screen.getByText('展示价格仅供参考，最终金额以支付时为准。'))
+			.element(screen.getByText('解锁大运流年与每月 10 次四类专题深读'))
+			.toBeInTheDocument();
+		await expect
+			.element(screen.getByText('最终价格与币种以结算页或应用商店为准。'))
 			.toBeInTheDocument();
 
 		const highlighted = document.querySelectorAll('.c-tier-card--highlight');

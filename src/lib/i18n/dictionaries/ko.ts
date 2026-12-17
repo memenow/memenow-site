@@ -18,7 +18,7 @@ export const ko: MessageSchema = {
 		scrollToContent: '아래로 스크롤',
 		navAriaLabel: '주요 내비게이션',
 		brandHomeAriaLabel: 'memenow 홈',
-		mastheadCta: 'YinYang Agent 열기',
+		mastheadCta: 'YinYang 열기',
 		footerTagline: '당신을 이해하는 AI 동반자',
 		sponsorsLabel: '스폰서',
 		studioRegion: '미국 델라웨어주',
@@ -39,76 +39,88 @@ export const ko: MessageSchema = {
 	catalog: {
 		freeLabel: '무료',
 		perMonthSuffix: '/월',
-		disclaimer: '결제 화면 금액이 최종입니다.',
+		perYearSuffix: '/년',
+		disclaimer: '최종 금액과 통화는 결제 화면 또는 앱 스토어 기준입니다.',
 		tiers: {
-			dailyDecree: {
-				badge: '매일 무료',
-				title: '오늘의 첨',
-				summary: '오늘 간지 기반 한 줄 안내.',
-				features: ['로그인 없음', '월간 무료 횟수 별도'],
-				cta: '오늘의 첨'
+			freeBase: {
+				badge: '기본 무료',
+				title: '기본 계정',
+				summary: '본인 기초 리포트와 일상 시서.',
+				features: [
+					'본인 기초 리포트(서문·원국 4장) 및 일간 카드',
+					'선택 시간대 기준 오늘과 7일 리듬',
+					'첫 본인 명식에 AI 질문 3회 제공, 로컬 규칙 응답 무료'
+				],
+				cta: 'YinYang 열기'
 			},
-			monthlyFree: {
-				badge: '무료',
-				title: '월간 무료 해석',
-				summary: '매월 2회 기초 배반.',
-				features: ['사주·오행 쉬운 풀이', '과거 연도 대조', '계정 보관'],
-				cta: '명식 보기'
+			profilePack: {
+				badge: '필요 시 추가',
+				title: '명식 작성권 묶음',
+				summary: '성인 프로필 작성권 2건 추가.',
+				features: [
+					'유효기간 없음, 동의받은 성인 프로필 추가 가능',
+					'첫 본인 명식과 승인된 보호자 명식은 차감 없음'
+				],
+				cta: '묶음 보기'
 			},
-			basicCredits: {
-				badge: '횟수 추가',
-				title: '기본 크레딧',
-				summary: '기초 해석 2회 추가.',
-				features: ['유효기간 없음·이월', '무료 소진 후 차감'],
-				cta: '크레딧 보기'
-			},
-			fullReport: {
+			singleUnlock: {
 				badge: '단건 해제',
-				title: '전체 리포트',
-				summary: '명식 1건 영구 해제.',
-				features: ['애정·커리어·건강·가족 4장', '10년 대운·세운과 추론 근거', '공유용 명식 카드'],
-				cta: '전체 리포트 해제'
+				title: '1회 잠금 해제',
+				summary: '확인된 본인 명식 1건의 대운과 세운.',
+				features: ['해당 명식의 대운·세운 2장 잠금 해제', '현재 대운·세운 유효기간 동안 계속 열람'],
+				cta: '대운·세운 해제'
 			},
 			monthlyMember: {
 				badge: '월간 구독',
-				title: '월간 멤버',
-				summary: '시운 추적과 명식 대화.',
+				title: '월간 멤버십',
+				summary: '주제 심층 해석, 두 명식 비교, 지속 대화.',
 				features: [
-					'일·주·월·연 시운 추적',
-					'명식 대화·정기 주제 업데이트',
-					'주기당 전체 리포트 5회'
+					'대운·세운과 4개 주제 심층 해석 매월 10회',
+					'매월 프로필 5건 및 상호 동의 두 명식 비교',
+					'지속 명식 대화와 선택형 음성 받아쓰기'
 				],
-				cta: '월간 멤버 보기'
+				cta: '월간 멤버십 보기'
+			},
+			annualMember: {
+				badge: '연간 구독',
+				title: '연간 멤버십',
+				summary: '12개월간 매월 동일한 멤버십 혜택 지급.',
+				features: [
+					'매월 프로필 5건과 심층 해석 10회 지급',
+					'대운·세운, 두 명식 비교, 지속 대화 포함'
+				],
+				cta: '연간 멤버십 보기'
 			}
 		},
 		platforms: {
 			web: {
-				statusLabel: '운영 중 · 7개 언어',
-				title: '웹 버전',
-				body: 'yinyang.memenow.xyz. 브라우저 즉시 실행.'
+				statusLabel: '운영 중 · 8개 언어 지역',
+				title: '웹 & 홈 화면 앱',
+				body: 'yinyang.memenow.xyz. 브라우저 즉시 실행, iPhone 홈 화면 추가 및 일반 문구 알림 지원.'
 			},
 			ios: {
 				statusLabel: '개발 중',
-				title: 'iPhone 네이티브 앱',
-				body: '전용 iOS 앱. 일상 확인과 알림.'
+				title: 'iPhone & iPad 앱',
+				body: '네이티브 앱. Apple 로그인, 앱 내 결제, 로컬·푸시 알림, 백그라운드 프라이버시 커버 지원.'
 			},
-			mcp: {
-				statusLabel: '계획 중',
-				title: 'AI 어시스턴트 연결',
-				body: '자주 쓰는 AI 도구와 연동.'
+			chatgpt: {
+				statusLabel: '개발 중',
+				title: 'ChatGPT 읽기 전용 연동',
+				body: '동의 후 ChatGPT에서 오늘·이번 주·전달된 리포트만 열람. 생년월일 입력·결제 불가, 언제든 해제.'
 			}
 		}
 	},
 	home: {
 		meta: {
 			title: 'memenow — 당신을 이해하는 AI 동반자',
-			description: '개인 AI 제품을 독립 개발하는 memenow LLC. 대표작 YinYang Agent.',
+			description: '개인 AI 제품을 독립 개발하는 memenow LLC. 대표작 YinYang.',
 			ogTitle: 'memenow — 당신을 이해하는 AI 동반자',
-			ogDescription: 'YinYang Agent: 진태양시 배반, 전체 리포트, 시운 주기, 명식 대화.'
+			ogDescription:
+				'YinYang: 절기·후보 명식 배반, 다척도 시서, 두 명식 비교, 프라이버시 분리 대화.'
 		},
 		hero: {
 			title: '당신을 이해하는 AI 동반자',
-			primaryCta: 'YinYang Agent 보기',
+			primaryCta: 'YinYang 보기',
 			secondaryCta: '바로 열기'
 		},
 		approach: {
@@ -116,48 +128,48 @@ export const ko: MessageSchema = {
 			beliefs: [
 				{
 					num: '01',
-					title: '맥락 유지',
-					body: '이전 대화에서 바로 이어갑니다.'
+					title: '규칙 기반 계산',
+					body: '독립 엔진이 사주와 시서를 계산하며, 출생 시각이 불확실할 때 억지로 추측하지 않습니다.'
 				},
 				{
 					num: '02',
 					title: '근거 공개',
-					body: '결론과 추론 과정을 함께 표시.'
+					body: '쉬운 설명과 함께 해당 간지 및 학파 근거를 함께 표시합니다.'
 				},
 				{
 					num: '03',
-					title: '데이터 자율권',
-					body: '개인 공간 보관, 언제든 내보내기·삭제.'
+					title: '프라이버시 주권',
+					body: '추적 제로, 항목별 동의, 생년월일 모델 미전송, 언제든 내보내기·삭제.'
 				}
 			]
 		},
 		flagship: {
-			title: 'YinYang Agent',
-			kicker: '사주 배반 · 시운 주기 · 명식 대화',
-			meta: 'yinyang.memenow.xyz · 7개 언어',
+			title: 'YinYang',
+			kicker: '사주 배반 · 다척도 시서 · 프라이버시 분리 대화',
+			meta: 'yinyang.memenow.xyz · 8개 언어 지역',
 			pillars: [
 				{
 					num: '01',
-					title: '진태양시 배반',
-					body: '출생지·절기 정밀 계산, 과거 연도부터 확인.'
+					title: '절기 및 후보 명식',
+					body: '양력·음력 윤달, 역사 시간대, 선택형 진태양시. 시각 미상 시 모든 후보의 공통점만 출력.'
 				},
 				{
 					num: '02',
-					title: '4장 전체 리포트',
-					body: '애정·커리어·건강·가족, 대운·세운 포함.'
+					title: '원국에서 7일 리듬까지',
+					body: '무료 원국 4장과 일간 카드, 대운·세운·월운과 시간대별 7일 리듬을 연결.'
 				},
 				{
 					num: '03',
-					title: '시운 주기',
-					body: '일·주·월·연 흐름 추적.'
+					title: '심층 해석·두 명식 비교·음성',
+					body: '일·재정·관계·컨디션 심층 해석, 상호 동의 두 명식 비교, 선택형 음성 받아쓰기.'
 				},
 				{
 					num: '04',
-					title: '명식 대화',
-					body: '저장 명식으로 질문, 정기 주제 업데이트.'
+					title: '프라이버시 분리와 일반 알림',
+					body: '생년월일과 과거 피드백은 AI 작성 모델로 보내지 않으며, 잠금 화면 알림에 해석 내용을 노출하지 않음.'
 				}
 			],
-			cta: '명식 보기',
+			cta: 'YinYang 열기',
 			detailLink: '상세'
 		},
 		access: {
@@ -165,61 +177,63 @@ export const ko: MessageSchema = {
 			items: [
 				{
 					num: '무료',
-					title: '오늘의 첨 & 월간 무료',
-					body: '오늘의 첨 무로그인, 로그인 시 매월 2회 무료.'
+					title: '기초 리포트와 일상 시서',
+					body: '원국 4장, 일간 카드, 오늘·7일 리듬, AI 질문 3회 및 로컬 규칙 응답 무료.'
 				},
 				{
 					num: '유료',
-					title: '단건 또는 월간',
-					body: '크레딧 $3.99 · 전체 리포트 $5.99 · 멤버 $9.99/월.'
+					title: '단건 해제 또는 멤버십',
+					body: '묶음 $3.99 · 단건 $5.99 · 월간 $9.69/월 · 연간 $85.90/년.'
 				},
 				{
 					num: '플랫폼',
-					title: '웹 운영 중',
-					body: '7개 언어 지원. iPhone 앱·AI 연결 개발 중.'
+					title: '웹 운영 중, 멀티 확장',
+					body: '웹·홈 화면 앱 8개 언어 지역 지원. iPhone/iPad 앱과 ChatGPT 읽기 전용 연동 개발 중.'
 				}
 			],
 			cta: '플랜 및 요금',
-			detailLink: 'YinYang Agent 상세'
+			detailLink: 'YinYang 상세'
 		}
 	},
 	products: {
 		meta: {
 			title: '제품 및 플랜 — memenow',
-			description: 'YinYang Agent 플랜 및 공개 요금.',
+			description: 'YinYang 플랜, 제공 한도 및 공개 참고 요금.',
 			ogTitle: '제품 및 플랜 — memenow',
-			ogDescription: '오늘의 첨, 월간 무료, 크레딧, 전체 리포트, 월간 멤버.'
+			ogDescription: '기본 계정, 명식 작성권 묶음, 1회 잠금 해제, 월간 멤버십, 연간 멤버십.'
 		},
 		hero: {
 			title: '제품 및 플랜',
-			primaryCta: '명식 보기',
+			primaryCta: 'YinYang 열기',
 			secondaryCta: '제품 상세'
 		},
 		yinyang: {
-			title: 'YinYang Agent',
-			status: '운영 중 · 7개 언어',
-			summary: '사주 배반, 시운 추적, 명식 대화.',
-			tags: ['진태양시 배반', '전체 리포트', '시운 주기', '명식 대화'],
+			title: 'YinYang',
+			status: '운영 중 · 8개 언어 지역',
+			summary:
+				'사주와 대운으로 전환점을 짚고, 일상 시서에 맞춰 프라이버시가 분리된 공간에서 대화합니다.',
+			tags: ['절기·후보 명식', '원국·대운·세운', '두 명식 비교·심층', '프라이버시 분리 대화'],
 			primaryCta: '앱 열기',
-			detailLink: '해석 방법'
+			detailLink: '제품 및 방법'
 		},
 		plans: {
 			title: '플랜 및 요금',
-			cta: '요금 페이지로',
-			libraryLink: '명리 자료실'
+			cta: 'YinYang 열기',
+			sampleLink: '해석 예시 먼저 보기'
 		}
 	},
 	productYinyang: {
 		meta: {
-			title: 'YinYang Agent — memenow',
-			description: '진태양시 배반, 이중 해석, 시운 주기, 명식 대화.',
-			ogTitle: 'YinYang Agent — 움직임과 멈춤 사이, 때가 있다',
-			ogDescription: '진태양시 배반, 전체 리포트, 시운 주기, 명식 대화.'
+			title: 'YinYang — memenow',
+			description:
+				'태어난 날부터 오늘의 나까지: 절기·후보 명식, 다척도 시서, 두 명식 비교, 프라이버시 분리 대화.',
+			ogTitle: 'YinYang — 태어난 날부터 오늘의 나까지',
+			ogDescription: '절기·후보 명식 배반, 자평·맹파 이중 근거, 다척도 시서, 프라이버시 분리 대화.'
 		},
 		hero: {
-			title: '움직임과 멈춤 사이, 때가 있다',
-			lede: '진태양시 배반, 자평·맹파 이중 관점, 시운 주기, 명식 대화.',
-			primaryCta: '명식 보기',
+			title: '태어난 날부터 오늘의 나까지',
+			lede: '절기·후보 명식 배반, 자평·맹파 이중 근거, 다척도 시서, 두 명식 비교, 프라이버시 분리 대화.',
+			primaryCta: 'YinYang 열기',
 			secondaryCta: '플랜 및 요금'
 		},
 		reading: {
@@ -227,66 +241,91 @@ export const ko: MessageSchema = {
 			highlights: [
 				{
 					num: '01',
-					title: '배반과 해석',
-					body: '간지·십신과 쉬운 풀이를 나란히 표시.'
+					title: '배반과 불확실 시각 처리',
+					body: '양력·음력 윤달, 역사 시간대, 선택형 경도 진태양시 지원. 시각이 모호하면 모든 후보를 계산해 공통 결론만 유지.'
 				},
 				{
 					num: '02',
-					title: '4장 전체 리포트',
-					body: '애정·커리어·건강·가족, 대운과 공유 카드.'
+					title: '원국과 다척도 시서',
+					body: '무료 서문·원국 4장과 20종 일간 카드. 대운·세운·월운과 시간대별 7일 리듬, 미전송 답장 초안을 연결.'
 				},
 				{
 					num: '03',
-					title: '시운 주기',
-					body: '5개 영역을 일·주·월·연으로 추적.'
+					title: '심층 해석과 두 명식 비교',
+					body: '일·재정·관계·컨디션 4개 주제 월간 심층 해석과 성인 간 상호 동의 두 명식 비교·타인 프로필 관리 지원.'
 				},
 				{
 					num: '04',
-					title: '대화와 자료실',
-					body: '저장 명식으로 질문, 내장 명리 자료실.'
+					title: '대화·음성 받아쓰기·일반 알림',
+					body: '명식과 시서를 근거로 질문하고 음성 받아쓰기를 초안으로 편집. 잠금 화면에 해석 내용이 없는 정시 알림 제공.'
 				}
 			]
 		},
 		method: {
 			title: '해석 방법',
-			lede: '절기 배반 → 자평·맹파 이중 분석 → 과거 연도 대조.',
+			lede: '양음력·절기 계산 → 자평·맹파 이중 근거 → 후보 일치 및 과거 대조.',
 			comparison: {
-				caption: 'YinYang Agent vs 일반 AI',
+				caption: 'YinYang vs 일반 AI',
 				genericLabel: '일반 AI 채팅',
-				yinyangLabel: 'YinYang Agent',
+				yinyangLabel: 'YinYang',
 				rows: [
 					{
-						feature: '배반',
-						generic: '시차·절기 경계 누락 잦음',
-						yinyang: '출생지 진태양시 + 천문 절기'
+						feature: '배반과 시각',
+						generic: '절기 경계·시차 누락, 미상 시각도 임의 추정',
+						yinyang: '천문 절기·역사 시간대 계산, 미상 시각은 후보 공통점만 출력'
 					},
 					{
-						feature: '분석',
-						generic: '단발성 일반 문구',
-						yinyang: '자평 조후 + 맹파 격국'
+						feature: '추론 근거',
+						generic: '출처 없는 단발성 일반 문구',
+						yinyang: '자평 조후와 맹파 격국 근거를 각 절에 연결'
 					},
 					{
-						feature: '근거',
-						generic: '결론만 있고 출처 없음',
-						yinyang: '추론 과정 + 내장 자료실'
+						feature: '프라이버시 분리',
+						generic: '생년월일과 대화 전문을 외부 모델로 전송',
+						yinyang: '생년월일·과거 피드백은 작성 모델 제외, 일반 경계는 로컬 응답'
 					},
 					{
-						feature: '검증',
-						generic: '질문 바꾸면 앞뒤 모순',
-						yinyang: '과거 주요 연도 먼저 대조'
+						feature: '시간 척도',
+						generic: '주기 연속성 없는 단발 채팅',
+						yinyang: '원국·10년 대운·세운·월운·7일 리듬을 일관 연결'
 					},
 					{
-						feature: '연속성',
-						generic: '창 닫으면 처음부터',
-						yinyang: '명식 저장·시운·대화 연동'
+						feature: '동의와 데이터',
+						generic: '보관 범위와 외부 연동 권한 불명확',
+						yinyang: 'AI·음성·알림 개별 동의, 기록 비우기·암호화 내보내기·즉시 삭제'
 					}
 				]
 			}
 		},
+		boundaries: {
+			title: '프라이버시와 경계',
+			items: [
+				{
+					num: '01',
+					title: '모델에 생년월일 미전송',
+					body: '원본 생년월일·좌표·과거 피드백은 AI 작성 모델에 전달하지 않으며, 추론 로그와 공유 캐시를 남기지 않습니다.'
+				},
+				{
+					num: '02',
+					title: '항목별 명시적 동의',
+					body: '외부 AI 대화, 음성 받아쓰기, 알림을 각기 독립 스위치로 제어하며 녹음과 미전송 초안은 저장하지 않습니다.'
+				},
+				{
+					num: '03',
+					title: '성인·보호자 모드 분리',
+					body: '계정은 성인 전용입니다. 승인된 보호자 명식은 규칙 기반 돌봄 안내만 제공하며 AI·공유·외부 연동에서 차단됩니다.'
+				},
+				{
+					num: '04',
+					title: '내보내기와 즉시 동결 삭제',
+					body: '대화 기록을 언제든 비울 수 있으며, 재인증 후 기간 한정 암호화 내보내기와 세션·알림·외부 권한을 즉시 동결하는 탈퇴를 지원합니다.'
+				}
+			]
+		},
 		platforms: {
 			title: '지원 플랫폼',
 			plansCta: '플랜 및 요금',
-			libraryLink: '명리 자료실'
+			sampleLink: '해석 예시 먼저 보기'
 		}
 	},
 	company: {
@@ -294,7 +333,7 @@ export const ko: MessageSchema = {
 			title: '소개 — memenow',
 			description: '2024년 델라웨어 설립. 개인 AI 제품을 독립 개발하는 memenow LLC.',
 			ogTitle: 'memenow 소개',
-			ogDescription: '독립 AI 회사 memenow LLC. 대표작 YinYang Agent.'
+			ogDescription: '독립 AI 회사 memenow LLC. 대표작 YinYang.'
 		},
 		hero: {
 			title: 'memenow 소개',
@@ -309,9 +348,9 @@ export const ko: MessageSchema = {
 				jurisdictionValue: '델라웨어',
 				jurisdictionLabel: '등록지',
 				jurisdictionDesc: '미국 LLC.',
-				localeCount: '7',
-				localeLabel: '언어',
-				localeDesc: '간·번·영·일·한·스·프.'
+				localeCount: '8',
+				localeLabel: '제품 언어',
+				localeDesc: '간·번(대만/홍콩)·영·일·한·스·프.'
 			}
 		},
 		principles: {
@@ -329,13 +368,13 @@ export const ko: MessageSchema = {
 				},
 				{
 					num: '03',
-					title: '방해 없음',
-					body: '팝업 없음, 라이트·다크 지원.'
+					title: '명확한 경계',
+					body: '팝업 없음, 항목별 동의, 라이트·다크 지원.'
 				},
 				{
 					num: '04',
 					title: '추적 제로',
-					body: '사이트 통계 없음, 앱 데이터 내보내기·삭제.'
+					body: '사이트 통계 없음, 앱 광고 추적 없음, 데이터 내보내기·삭제.'
 				}
 			]
 		},
@@ -350,13 +389,13 @@ export const ko: MessageSchema = {
 				},
 				{
 					year: '2025',
-					title: 'YinYang Agent 출시',
-					body: '웹 버전 공개, 절기 배반·이중 해석.'
+					title: '초기 웹 버전 공개',
+					body: '절기 배반과 자평·맹파 이중 해석 출시.'
 				},
 				{
 					year: '2026',
-					title: '7개 언어 & 멀티 플랫폼',
-					body: '7개 언어·공개 플랜, iPhone 앱·AI 연결 진행.'
+					title: 'YinYang 재구축 및 멀티 플랫폼',
+					body: '독립 배반 엔진·생년월일 비전송 AI·8개 언어 지역 지원 정비, iPhone/iPad 및 ChatGPT 읽기 전용 연동 개발 중.'
 				}
 			]
 		}
@@ -367,7 +406,7 @@ export const ko: MessageSchema = {
 			description: 'memenow.xyz 개인정보 처리방침.'
 		},
 		hero: {
-			updated: '2026-11-24 업데이트',
+			updated: '2026-12-16 업데이트',
 			title: '개인정보 처리방침',
 			lede: '광고·추적 없음. 화면 설정만 로컬 저장.'
 		},
@@ -375,11 +414,11 @@ export const ko: MessageSchema = {
 		summaryPoints: [
 			'제3자 광고·추적 스크립트 없음.',
 			'테마·모션 설정은 브라우저에만 보관.',
-			'내보내기·삭제: privacy@memenow.xyz.'
+			'YinYang 앱 내 동의 철회·암호화 내보내기·탈퇴 지원, 또는 privacy@memenow.xyz 문의.'
 		],
 		scope: {
 			title: '적용 범위',
-			body: '<strong>memenow LLC</strong> 운영 <strong>memenow.xyz</strong> 공개 페이지에 적용. YinYang Agent는 앱 내 별도 정책을 따릅니다.'
+			body: '<strong>memenow LLC</strong> 운영 <strong>memenow.xyz</strong> 공개 페이지에 적용. YinYang은 앱 내 별도 개인정보 안내, 동의 제어 및 내보내기·삭제 도구를 제공합니다.'
 		},
 		data: {
 			title: '로컬 설정 및 로그',
@@ -397,24 +436,24 @@ export const ko: MessageSchema = {
 			description: 'memenow.xyz 이용약관.'
 		},
 		hero: {
-			updated: '2026-11-24 업데이트',
+			updated: '2026-12-16 업데이트',
 			title: '이용약관',
-			lede: '적용 범위, 문화적 참고 기준 및 권리.'
+			lede: '적용 범위, 성인 자격, 문화적 참고 기준 및 권리.'
 		},
 		summaryTitle: '요약',
 		summaryPoints: [
-			'사주 콘텐츠는 문화 참고용이며 의료·법률·재무 자문이 아닙니다.',
-			'개인 해석과 리포트는 영구 보관·비상업 공유 가능.',
+			'YinYang 계정은 성인 전용이며 사주 콘텐츠는 문화 참고용으로 의료·법률·재무 자문이 아닙니다.',
+			'개인 해석, 일간 카드 및 유효기간 내 리포트는 본인 보관·비상업 공유 가능.',
 			'문의: hello@memenow.xyz / support@memenow.xyz.'
 		],
 		scope: {
 			title: '적용 범위',
-			body: '<strong>memenow LLC</strong> 운영 <strong>memenow.xyz</strong> 공개 페이지에 적용. YinYang Agent는 별도 약관과 환불 규정을 따릅니다.'
+			body: '<strong>memenow LLC</strong> 운영 <strong>memenow.xyz</strong> 공개 페이지에 적용. YinYang은 별도 이용 안내, 자격 요건과 환불 규정을 따릅니다.'
 		},
 		disclaimer: {
 			title: '문화적 참고 및 AI',
 			p1: '사주·오행은 전통 문화 기반 성찰 참고 자료이며 <strong>의료·심리·법률·재무 자문을 대체하지 않습니다</strong>.',
-			p2: '명식 사실과 AI 작문을 결합한 해석으로 미래를 보장하지 않으며 결정 책임은 본인에게 있습니다.'
+			p2: '규칙 기반 명식 사실과 선택형 AI 작문을 결합한 해석으로 미래를 보장하지 않으며 결정 책임은 본인에게 있습니다.'
 		},
 		warranty: {
 			title: '있는 그대로 제공',
@@ -426,8 +465,8 @@ export const ko: MessageSchema = {
 		},
 		ip: {
 			title: '권리',
-			p1: '‘memenow’·‘YinYang Agent’ 상표와 디자인은 memenow LLC 소유입니다.',
-			p2: '생성된 개인 해석과 리포트는 영구 열람·보관·비상업 공유할 수 있습니다.'
+			p1: '‘memenow’·‘YinYang’ 상표와 디자인은 memenow LLC 소유입니다.',
+			p2: 'YinYang에서 생성된 개인 해석, 일간 카드 및 유효기간 내 리포트는 본인 열람·보관·비상업 공유할 수 있습니다.'
 		},
 		law: {
 			title: '준거법',

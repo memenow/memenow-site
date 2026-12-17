@@ -36,7 +36,7 @@
 	{#snippet cta()}
 		<div class="c-chapter__actions">
 			<ArtifactCta
-				href={yinyangAppHref(locale())}
+				href={yinyangAppHref()}
 				variant="outline"
 				size="lg"
 				rel="noopener noreferrer"
@@ -73,6 +73,18 @@
 	/>
 </Chapter>
 
+<Chapter id="boundaries" align="left" headless title={t.boundaries.title}>
+	<div class="c-stack-grid">
+		{#each t.boundaries.items as item (item.num)}
+			<div class="c-stack-grid__item">
+				<span class="c-stack-grid__num">{item.num}</span>
+				<h3 class="c-stack-grid__title">{item.title}</h3>
+				<p class="c-stack-grid__body">{item.body}</p>
+			</div>
+		{/each}
+	</div>
+</Chapter>
+
 <Chapter id="platforms" align="left" headless title={t.platforms.title}>
 	<div class="c-platform-grid">
 		{#each platforms as platform (platform.id)}
@@ -96,11 +108,11 @@
 			</ArtifactCta>
 			<a
 				class="c-chapter__more-link"
-				href={yinyangAppHref(locale(), '/library')}
+				href={yinyangAppHref('sample')}
 				rel="noopener noreferrer"
 				target="_blank"
 			>
-				{t.platforms.libraryLink} →
+				{t.platforms.sampleLink} →
 			</a>
 		</div>
 	{/snippet}

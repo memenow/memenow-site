@@ -18,7 +18,7 @@ export const fr: MessageSchema = {
 		scrollToContent: 'Défiler vers le bas',
 		navAriaLabel: 'Navigation principale',
 		brandHomeAriaLabel: 'Accueil memenow',
-		mastheadCta: 'Ouvrir YinYang Agent',
+		mastheadCta: 'Ouvrir YinYang',
 		footerTagline: 'Un compagnon d’IA qui vous connaît',
 		sponsorsLabel: 'Sponsors',
 		studioRegion: 'Delaware, États-Unis',
@@ -39,84 +39,91 @@ export const fr: MessageSchema = {
 	catalog: {
 		freeLabel: 'Gratuit',
 		perMonthSuffix: '/mois',
-		disclaimer: 'Le prix final s’affiche au paiement.',
+		perYearSuffix: '/an',
+		disclaimer: 'Le prix final et la devise s’affichent au paiement ou sur l’App Store.',
 		tiers: {
-			dailyDecree: {
-				badge: 'Gratuit / jour',
-				title: 'Décret du jour',
-				summary: 'Note issue des piliers du jour.',
-				features: ['Sans compte', 'Hors quota mensuel'],
-				cta: 'Décret du jour'
-			},
-			monthlyFree: {
-				badge: 'Gratuit',
-				title: 'Gratuit mensuel',
-				summary: '2 lectures de base par mois.',
+			freeBase: {
+				badge: 'Base gratuite',
+				title: 'Compte de base',
+				summary: 'Rapport natal personnel et rythme quotidien.',
 				features: [
-					'Quatre Piliers en texte clair',
-					'Vérification du passé',
-					'Sauvegardé en compte'
+					'Introduction, 4 chapitres natals et Portrait du Maître du Jour',
+					'Rythme du jour et sur 7 jours selon votre fuseau horaire',
+					'3 tours d’IA offerts sur votre thème + réponses locales par règles'
 				],
-				cta: 'Lire mon thème'
+				cta: 'Ouvrir YinYang'
 			},
-			basicCredits: {
+			profilePack: {
 				badge: 'Recharge',
-				title: 'Crédits de base',
-				summary: 'Ajoute 2 lectures de base.',
-				features: ['Sans expiration, reportables', 'Utilisés après le quota mensuel'],
-				cta: 'Voir les crédits'
-			},
-			fullReport: {
-				badge: 'Paiement unique',
-				title: 'Rapport complet',
-				summary: 'Déblocage permanent par thème.',
+				title: 'Lot de crédits de profil',
+				summary: 'Ajoute 2 crédits de profil adulte.',
 				features: [
-					'Amour, Carrière, Santé, Famille',
-					'Cycles 10 ans, prévision et bases',
-					'Carte partageable'
+					'Sans expiration ; ajoutez des profils adultes autorisés',
+					'Premier thème personnel et profils de tutelle validés sans crédit'
 				],
-				cta: 'Débloquer le rapport'
+				cta: 'Voir le lot'
+			},
+			singleUnlock: {
+				badge: 'Paiement unique',
+				title: 'Déblocage à l’unité',
+				summary: 'Cycle de dix ans et lecture annuelle pour un thème.',
+				features: [
+					'Débloque les deux chapitres de période pour votre thème confirmé',
+					'Lisible pendant toute la durée de l’année et de la décennie actives'
+				],
+				cta: 'Débloquer les périodes'
 			},
 			monthlyMember: {
 				badge: 'Mensuel',
-				title: 'Membre mensuel',
-				summary: 'Cycles et dialogue continus.',
+				title: 'Abonnement mensuel',
+				summary: 'Lectures approfondies, comparaison à deux et dialogue continu.',
 				features: [
-					'Cycles quotidiens, hebdo, mensuels et annuels',
-					'Dialogue + suivis thématiques',
-					'5 Rapports complets par cycle'
+					'Cycle 10 ans, lecture annuelle et 10 lectures approfondies/mois sur 4 thèmes',
+					'5 crédits de profil/mois et comparaison à deux sur accord mutuel',
+					'Dialogue continu et dictée vocale optionnelle'
 				],
-				cta: 'Voir l’abonnement'
+				cta: 'Voir l’offre mensuelle'
+			},
+			annualMember: {
+				badge: 'Annuel',
+				title: 'Abonnement annuel',
+				summary: 'Mêmes quotas mensuels attribués sur 12 mois.',
+				features: [
+					'5 crédits de profil et 10 lectures approfondies chaque mois',
+					'Inclut les périodes, la comparaison à deux et le dialogue continu'
+				],
+				cta: 'Voir l’offre annuelle'
 			}
 		},
 		platforms: {
 			web: {
-				statusLabel: 'En ligne · 7 langues',
-				title: 'Web',
-				body: 'yinyang.memenow.xyz — direct sur navigateur.'
+				statusLabel: 'En ligne · 8 variantes',
+				title: 'Web et app écran d’accueil',
+				body: 'yinyang.memenow.xyz — direct sur navigateur, ajoutable à l’écran d’accueil iPhone avec rappels génériques.'
 			},
 			ios: {
 				statusLabel: 'En développement',
-				title: 'App iPhone',
-				body: 'App native iOS pour le suivi quotidien et rappels.'
+				title: 'App iPhone et iPad',
+				body: 'App native avec Connexion avec Apple, achats intégrés, rappels locaux ou push et voile privé en arrière-plan.'
 			},
-			mcp: {
-				statusLabel: 'Prévu',
-				title: 'Liens IA',
-				body: 'Reliez votre thème à vos outils IA.'
+			chatgpt: {
+				statusLabel: 'En développement',
+				title: 'ChatGPT en lecture seule',
+				body: 'Consultez le jour, la semaine et vos rapports livrés dans ChatGPT après accord. Sans saisie natale ni paiement ; révocable à tout moment.'
 			}
 		}
 	},
 	home: {
 		meta: {
 			title: 'memenow — Un compagnon d’IA qui vous connaît',
-			description: 'memenow LLC développe des produits d’IA personnelle, dont YinYang Agent.',
+			description: 'memenow LLC développe des produits d’IA personnelle, dont YinYang.',
 			ogTitle: 'memenow — Un compagnon d’IA qui vous connaît',
-			ogDescription: 'YinYang Agent : thème solaire, Rapport complet, Cycles de temps et dialogue.'
+			ogDescription:
+				'YinYang : thèmes par termes solaires et candidats, multi-échelles, comparaison à deux et dialogue isolé.'
 		},
 		hero: {
 			title: 'Un compagnon d’IA qui vous connaît',
-			primaryCta: 'Découvrir YinYang Agent',
+			primaryCta: 'Découvrir YinYang',
 			secondaryCta: 'Ouvrir l’app'
 		},
 		approach: {
@@ -124,48 +131,48 @@ export const fr: MessageSchema = {
 			beliefs: [
 				{
 					num: '01',
-					title: 'Mémoire longue',
-					body: 'Garde le contexte d’une session à l’autre.'
+					title: 'Calcul par règles',
+					body: 'Un moteur indépendant calcule piliers et cycles sans inventer une heure de naissance absente.'
 				},
 				{
 					num: '02',
 					title: 'Montrer la base',
-					body: 'Le raisonnement accompagne chaque réponse.'
+					body: 'Chaque section relie le texte clair aux piliers et règles d’école correspondants.'
 				},
 				{
 					num: '03',
-					title: 'Vos données',
-					body: 'Espace privé. Export ou suppression à tout moment.'
+					title: 'Données sous votre contrôle',
+					body: 'Zéro suivi, consentements séparés, aucune donnée natale dans les modèles d’écriture, export ou suppression libres.'
 				}
 			]
 		},
 		flagship: {
-			title: 'YinYang Agent',
-			kicker: 'Quatre Piliers · Cycles de temps · Dialogue',
-			meta: 'yinyang.memenow.xyz · 7 langues',
+			title: 'YinYang',
+			kicker: 'Quatre Piliers · Multi-échelles · Dialogue privé',
+			meta: 'yinyang.memenow.xyz · 8 variantes',
 			pillars: [
 				{
 					num: '01',
-					title: 'Thème solaire',
-					body: 'Lieu de naissance et termes solaires, vérifié sur le passé.'
+					title: 'Termes solaires et thèmes candidats',
+					body: 'Calendriers solaire et lunaire (mois intercalaires), fuseaux historiques et heure solaire optionnelle ; sans heure sûre, seul le consensus reste.'
 				},
 				{
 					num: '02',
-					title: 'Rapport complet',
-					body: 'Amour, Carrière, Santé, Famille + cycles de 10 ans.'
+					title: 'Du thème natal au rythme quotidien',
+					body: '4 chapitres natals et Portrait gratuits, reliés aux cycles de 10 ans, à l’année et à la semaine de 7 jours.'
 				},
 				{
 					num: '03',
-					title: 'Cycles de temps',
-					body: 'Suivi quotidien, hebdomadaire, mensuel et annuel.'
+					title: 'Approfondis, comparaison et voix',
+					body: 'Carrière, Finances, Vie affective, Énergie ; comparaison à deux sur accord mutuel et dictée vocale optionnelle.'
 				},
 				{
 					num: '04',
-					title: 'Dialogue sur thème',
-					body: 'Questions sur thèmes enregistrés + suivis réguliers.'
+					title: 'Isolement privé et rappels sobres',
+					body: 'Dates natales et retours passés exclus des modèles d’écriture ; notifications verrouillées sans texte de lecture.'
 				}
 			],
-			cta: 'Lire mon thème',
+			cta: 'Ouvrir YinYang',
 			detailLink: 'Détails'
 		},
 		access: {
@@ -173,61 +180,70 @@ export const fr: MessageSchema = {
 			items: [
 				{
 					num: 'Gratuit',
-					title: 'Quota quotidien et mensuel',
-					body: 'Décret sans compte ; 2 lectures de base/mois connecté.'
+					title: 'Rapport de base et rythme quotidien',
+					body: '4 chapitres natals, Portrait, rythme jour/semaine, 3 tours d’IA et réponses locales par règles.'
 				},
 				{
 					num: 'Payant',
-					title: 'À l’acte ou mensuel',
-					body: 'Crédits $3.99 · Rapport $5.99 · Membre $9.99/mois.'
+					title: 'Crédits, déblocage ou abonnement',
+					body: 'Lot $3.99 · Unité $5.99 · Mensuel $9.69/mois · Annuel $85.90/an.'
 				},
 				{
 					num: 'Plateformes',
-					title: 'Web en ligne',
-					body: '7 langues actives ; app iPhone et liens IA en cours.'
+					title: 'Web en ligne, multi-supports en cours',
+					body: '8 variantes sur Web et écran d’accueil ; iPhone/iPad et ChatGPT en lecture seule en développement.'
 				}
 			],
 			cta: 'Offres et tarifs',
-			detailLink: 'Détails YinYang Agent'
+			detailLink: 'Détails YinYang'
 		}
 	},
 	products: {
 		meta: {
 			title: 'Produits et offres — memenow',
-			description: 'Offres et tarifs publics de YinYang Agent.',
+			description: 'Offres, quotas et tarifs publics de référence de YinYang.',
 			ogTitle: 'Produits et offres — memenow',
-			ogDescription: 'Décret du jour, Gratuit mensuel, Crédits, Rapport complet et Membre.'
+			ogDescription:
+				'Compte de base, Lot de crédits, Déblocage à l’unité, Abonnement mensuel et Abonnement annuel.'
 		},
 		hero: {
 			title: 'Produits et offres',
-			primaryCta: 'Lire mon thème',
+			primaryCta: 'Ouvrir YinYang',
 			secondaryCta: 'Détails'
 		},
 		yinyang: {
-			title: 'YinYang Agent',
-			status: 'En ligne · 7 langues',
-			summary: 'Quatre Piliers, cycles de temps et dialogue.',
-			tags: ['Heure solaire', 'Rapport complet', 'Cycles de temps', 'Dialogue'],
+			title: 'YinYang',
+			status: 'En ligne · 8 variantes',
+			summary:
+				'Relisez vos tournants au fil du BaZi et des cycles de dix ans, puis échangez sur le présent dans un espace isolé.',
+			tags: [
+				'Termes solaires et candidats',
+				'Natal au cycle annuel',
+				'Comparaison et approfondis',
+				'Dialogue isolé'
+			],
 			primaryCta: 'Ouvrir l’app',
-			detailLink: 'Méthode'
+			detailLink: 'Produit et méthode'
 		},
 		plans: {
 			title: 'Offres et tarifs',
-			cta: 'Voir les tarifs',
-			libraryLink: 'Bibliothèque BaZi'
+			cta: 'Ouvrir YinYang',
+			sampleLink: 'Voir un exemple'
 		}
 	},
 	productYinyang: {
 		meta: {
-			title: 'YinYang Agent — memenow',
-			description: 'Thème solaire, double lecture, cycles et dialogue.',
-			ogTitle: 'YinYang Agent — Entre calme et élan, le juste tempo',
-			ogDescription: 'Thème solaire, Rapport complet, cycles et dialogue.'
+			title: 'YinYang — memenow',
+			description:
+				'De votre naissance à aujourd’hui : thèmes candidats par termes solaires, multi-échelles, comparaison à deux et dialogue isolé.',
+			ogTitle: 'YinYang — De votre naissance à aujourd’hui',
+			ogDescription:
+				'Termes solaires et thèmes candidats, bases Ziping et Mangpai, multi-échelles et dialogue isolé.'
 		},
 		hero: {
-			title: 'Entre calme et élan, le juste tempo',
-			lede: 'Thème solaire, double lecture Ziping & Mangpai, cycles et dialogue.',
-			primaryCta: 'Lire mon thème',
+			title: 'De votre naissance à aujourd’hui',
+			lede: 'Termes solaires et thèmes candidats, bases Ziping et Mangpai, multi-échelles, comparaison à deux et dialogue isolé.',
+			primaryCta: 'Ouvrir YinYang',
 			secondaryCta: 'Offres et tarifs'
 		},
 		reading: {
@@ -235,66 +251,92 @@ export const fr: MessageSchema = {
 			highlights: [
 				{
 					num: '01',
-					title: 'Thème et lecture',
-					body: 'Piliers et Dix Dieux face à un texte clair.'
+					title: 'Calcul et heure incertaine',
+					body: 'Calendriers solaire et lunaire (mois intercalaires), fuseaux historiques et longitude optionnelle ; calcule tous les candidats si l’heure manque.'
 				},
 				{
 					num: '02',
-					title: 'Rapport 4 chapitres',
-					body: 'Amour, Carrière, Santé, Famille + cycles et carte.'
+					title: 'Thème natal et multi-échelles',
+					body: 'Introduction, 4 chapitres natals et 20 Portraits gratuits ; relie cycles de 10 ans, année, mois et 7 jours avec brouillons non envoyés.'
 				},
 				{
 					num: '03',
-					title: 'Cycles de temps',
-					body: 'Suivi du jour à l’année sur cinq domaines.'
+					title: 'Approfondis et lecture à deux',
+					body: 'Lectures mensuelles Carrière, Finances, Vie affective et Énergie, plus comparaison à deux sur accord mutuel et profils adultes.'
 				},
 				{
 					num: '04',
-					title: 'Dialogue et bibliothèque',
-					body: 'Questions sur thèmes archivés + Bibliothèque BaZi.'
+					title: 'Dialogue, dictée et rappels',
+					body: 'Questions ancrées sur votre thème ou la semaine, dictée vocale éditable avant envoi et rappels génériques sans contenu sensible.'
 				}
 			]
 		},
 		method: {
 			title: 'Méthode',
-			lede: 'Termes solaires → double analyse Ziping & Mangpai → vérification du passé.',
+			lede: 'Calendrier et termes solaires → bases Ziping et Mangpai → consensus des candidats et vérification.',
 			comparison: {
-				caption: 'YinYang Agent vs IA générique',
+				caption: 'YinYang vs IA générique',
 				genericLabel: 'Chat IA générique',
-				yinyangLabel: 'YinYang Agent',
+				yinyangLabel: 'YinYang',
 				rows: [
 					{
-						feature: 'Thème',
-						generic: 'Omet l’heure solaire et les termes',
-						yinyang: 'Heure solaire locale + termes astronomiques'
-					},
-					{
-						feature: 'Analyse',
-						generic: 'Réponse générique en un jet',
-						yinyang: 'Équilibre Ziping + structure Mangpai'
+						feature: 'Thème et heure',
+						generic: 'Omet les termes solaires et invente l’heure manquante',
+						yinyang:
+							'Termes astronomiques et fuseaux historiques ; consensus des candidats uniquement'
 					},
 					{
 						feature: 'Bases',
-						generic: 'Conclusions sans source',
-						yinyang: 'Trace complète + Bibliothèque BaZi'
+						generic: 'Réponse générique en un jet sans sources',
+						yinyang: 'Équilibre Ziping et structure Mangpai reliés à chaque section'
 					},
 					{
-						feature: 'Calibrage',
-						generic: 'Se contredit si reformulé',
-						yinyang: 'Vérifie d’abord les années clés passées'
+						feature: 'Isolement privé',
+						generic: 'Envoie la naissance et les chats bruts aux modèles externes',
+						yinyang: 'Naissance et retours passés exclus du modèle ; règles locales d’abord'
 					},
 					{
-						feature: 'Continuité',
-						generic: 'Repart à zéro à la fermeture',
-						yinyang: 'Thèmes archivés liés aux cycles et au chat'
+						feature: 'Échelles',
+						generic: 'Chat ponctuel sans suivi des cycles',
+						yinyang: 'Relie thème natal, décennies, année, mois et rythme sur 7 jours'
+					},
+					{
+						feature: 'Consentement et données',
+						generic: 'Conservation et accès tiers flous',
+						yinyang: 'Choix séparés IA, voix et rappels ; effacement, export chiffré ou suppression'
 					}
 				]
 			}
 		},
+		boundaries: {
+			title: 'Confidentialité et limites',
+			items: [
+				{
+					num: '01',
+					title: 'Aucune donnée natale dans l’IA',
+					body: 'Dates natales, coordonnées et retours passés n’atteignent jamais les modèles d’écriture, sans journaux d’inférence ni cache partagé.'
+				},
+				{
+					num: '02',
+					title: 'Consentements distincts',
+					body: 'Dialogue IA externe, dictée vocale et rappels ont chacun leur interrupteur ; l’audio et les brouillons non envoyés ne sont pas stockés.'
+				},
+				{
+					num: '03',
+					title: 'Séparation adulte et tutelle',
+					body: 'Comptes réservés aux adultes ; les profils de tutelle validés reçoivent uniquement des notes de soin par règles, sans IA, partage ni app externe.'
+				},
+				{
+					num: '04',
+					title: 'Export et suppression immédiate',
+					body: 'Effacez le fil à tout moment, téléchargez un export chiffré après reconnexion ou supprimez le compte pour geler sessions, rappels et accès.'
+				}
+			]
+		},
 		platforms: {
 			title: 'Plateformes',
 			plansCta: 'Offres et tarifs',
-			libraryLink: 'Bibliothèque BaZi'
+			sampleLink: 'Voir un exemple'
 		}
 	},
 	company: {
@@ -302,7 +344,7 @@ export const fr: MessageSchema = {
 			title: 'Société — memenow',
 			description: 'memenow LLC, fondée en 2024 au Delaware, crée des produits d’IA personnelle.',
 			ogTitle: 'À propos de memenow',
-			ogDescription: 'Société indépendante d’IA memenow LLC, créateurs de YinYang Agent.'
+			ogDescription: 'Société indépendante d’IA memenow LLC, créateurs de YinYang.'
 		},
 		hero: {
 			title: 'À propos de memenow',
@@ -317,9 +359,9 @@ export const fr: MessageSchema = {
 				jurisdictionValue: 'Delaware',
 				jurisdictionLabel: 'Enregistrement',
 				jurisdictionDesc: 'LLC américaine.',
-				localeCount: '7',
-				localeLabel: 'Langues',
-				localeDesc: 'ZH, ZH-TW, EN, JA, KO, ES, FR.'
+				localeCount: '8',
+				localeLabel: 'Variantes',
+				localeDesc: 'ZH-CN, ZH-TW, ZH-HK, EN, JA, KO, ES, FR.'
 			}
 		},
 		principles: {
@@ -337,13 +379,13 @@ export const fr: MessageSchema = {
 				},
 				{
 					num: '03',
-					title: 'Sans distraction',
-					body: 'Zéro pop-up ; thèmes clair et sombre.'
+					title: 'Limites claires',
+					body: 'Zéro pop-up, consentements séparés, thèmes clair et sombre.'
 				},
 				{
 					num: '04',
 					title: 'Zéro suivi',
-					body: 'Aucune mesure ici ; export et suppression dans l’app.'
+					body: 'Aucune mesure ici ni traceur publicitaire dans l’app ; export ou suppression libres.'
 				}
 			]
 		},
@@ -358,13 +400,13 @@ export const fr: MessageSchema = {
 				},
 				{
 					year: '2025',
-					title: 'Lancement de YinYang Agent',
-					body: 'Web en ligne avec thème solaire et double lecture.'
+					title: 'Première version web',
+					body: 'Mise en ligne du calcul par termes solaires et double lecture Ziping & Mangpai.'
 				},
 				{
 					year: '2026',
-					title: '7 langues et nouvelles plateformes',
-					body: '7 langues et tarifs publics ; app iPhone et liens IA en cours.'
+					title: 'Refonte de YinYang et multi-supports',
+					body: 'Moteur isolé, IA sans données natales et 8 variantes ; apps iPhone/iPad et ChatGPT en lecture seule en développement.'
 				}
 			]
 		}
@@ -375,7 +417,7 @@ export const fr: MessageSchema = {
 			description: 'Politique de confidentialité de memenow.xyz.'
 		},
 		hero: {
-			updated: 'MIS À JOUR LE 2026-11-24',
+			updated: 'MIS À JOUR LE 2026-12-16',
 			title: 'Politique de confidentialité',
 			lede: 'Sans pub ni mesure tierce : réglages locaux uniquement.'
 		},
@@ -383,11 +425,11 @@ export const fr: MessageSchema = {
 		summaryPoints: [
 			'Aucune pub ni script de suivi.',
 			'Thème et animations restent dans votre navigateur.',
-			'Écrivez à privacy@memenow.xyz pour exporter ou supprimer vos données.'
+			'Retirez un accord, exportez ou supprimez votre compte dans YinYang, ou écrivez à privacy@memenow.xyz.'
 		],
 		scope: {
 			title: 'Champ d’application',
-			body: 'Couvre <strong>memenow.xyz</strong> de <strong>memenow LLC</strong>. YinYang Agent dispose de sa propre politique et gestion des données.'
+			body: 'Couvre <strong>memenow.xyz</strong> de <strong>memenow LLC</strong>. YinYang dispose de sa propre notice, de réglages de consentement et d’outils d’export et de suppression.'
 		},
 		data: {
 			title: 'Réglages locaux et journaux',
@@ -405,24 +447,24 @@ export const fr: MessageSchema = {
 			description: 'Conditions d’utilisation de memenow.xyz.'
 		},
 		hero: {
-			updated: 'MIS À JOUR LE 2026-11-24',
+			updated: 'MIS À JOUR LE 2026-12-16',
 			title: 'Conditions d’utilisation',
-			lede: 'Champ d’application, référence culturelle et droits sur vos lectures.'
+			lede: 'Champ d’application, accès adulte, référence culturelle et droits sur vos lectures.'
 		},
 		summaryTitle: 'L’essentiel',
 		summaryPoints: [
-			'Référence culturelle ; ne remplace jamais un avis médical, juridique ou financier.',
-			'Vos lectures vous appartiennent pour sauvegarde et partage non commercial.',
+			'Les comptes YinYang sont réservés aux adultes ; le contenu est culturel et ne remplace pas un avis médical, juridique ou financier.',
+			'Vos lectures personnelles, Portraits et rapports actifs restent vôtres pour sauvegarde et partage non commercial.',
 			'Contact : hello@memenow.xyz ou support@memenow.xyz.'
 		],
 		scope: {
 			title: 'Champ d’application',
-			body: 'Couvre <strong>memenow.xyz</strong> de <strong>memenow LLC</strong>. YinYang Agent possède ses propres conditions et règles de remboursement.'
+			body: 'Couvre <strong>memenow.xyz</strong> de <strong>memenow LLC</strong>. YinYang possède ses propres conditions produit, règles d’éligibilité et de remboursement.'
 		},
 		disclaimer: {
 			title: 'Référence culturelle et IA',
 			p1: 'Quatre Piliers et Cinq Éléments relèvent de la tradition culturelle à fin de réflexion et <strong>ne remplacent pas un conseil médical, psychologique, juridique ou financier</strong>.',
-			p2: 'Ils associent données du thème et rédaction assistée par IA, sans promesse sur l’avenir ; vos décisions vous appartiennent.'
+			p2: 'Ils associent données de thème calculées par règles et rédaction assistée optionnelle par IA, sans promesse sur l’avenir ; vos décisions vous appartiennent.'
 		},
 		warranty: {
 			title: 'En l’état',
@@ -434,8 +476,8 @@ export const fr: MessageSchema = {
 		},
 		ip: {
 			title: 'Droits',
-			p1: 'Les marques et le design « memenow » et « YinYang Agent » appartiennent à memenow LLC.',
-			p2: 'Vos lectures et Rapports complets restent vôtres pour lecture, sauvegarde et partage non commercial.'
+			p1: 'Les marques et le design « memenow » et « YinYang » appartiennent à memenow LLC.',
+			p2: 'Les lectures personnelles, Portraits et rapports actifs générés dans YinYang restent vôtres pour lecture, sauvegarde et partage non commercial.'
 		},
 		law: {
 			title: 'Droit applicable',

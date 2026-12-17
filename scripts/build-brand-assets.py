@@ -126,7 +126,7 @@ def write_site_manifest() -> None:
     manifest = {
         'name': 'memenow',
         'short_name': 'memenow',
-        'description': 'memenow — Independent AI studio crafting YinYang Agent.',
+        'description': 'memenow — Independent AI studio crafting YinYang.',
         'start_url': '/',
         'display': 'standalone',
         'background_color': '#F2F5F9',

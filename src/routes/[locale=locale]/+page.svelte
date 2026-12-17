@@ -27,7 +27,7 @@
 			</ArtifactCta>
 			<a
 				class="c-chapter__more-link"
-				href={yinyangAppHref(locale())}
+				href={yinyangAppHref()}
 				rel="noopener noreferrer"
 				target="_blank"
 			>
@@ -68,7 +68,7 @@
 
 		<div class="c-chapter__actions">
 			<ArtifactCta
-				href={yinyangAppHref(locale())}
+				href={yinyangAppHref()}
 				variant="outline"
 				size="lg"
 				rel="noopener noreferrer"

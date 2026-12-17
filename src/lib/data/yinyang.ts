@@ -1,67 +1,69 @@
-import type { Locale, MessageSchema } from '$lib/i18n';
+import type { MessageSchema } from '$lib/i18n';
 import type { TierItem } from '$lib/components/editorial/TierGrid.svelte';
-import { yinyangAppHref } from './site';
+import { yinyangAppHref, type YinyangAppAnchor } from './site';
 
 /**
- * Structured product facts for YinYang Agent, aligned with the server-owned
- * payment catalog in `yinyang-core` (`payment-catalog.ts`) and the 5-tier
- * value ladder in `yinyang-agent-ui`. Pure data — safe for client and SSR
- * bundles; all user-facing prose lives in `$lib/i18n/dictionaries/`.
+ * Structured product facts for YinYang, aligned with the current server
+ * commerce catalog and multi-platform product surfaces (Web, iOS, ChatGPT).
+ * Pure data — safe for client and SSR bundles; all user-facing prose lives in
+ * `$lib/i18n/dictionaries/`.
  */
 
-export const YINYANG_FREE_MONTHLY_READINGS = 2;
-export const YINYANG_BASIC_CREDITS_UNITS = 2;
-export const YINYANG_MEMBER_INCLUDED_UNLOCKS = 5;
+export const YINYANG_FREE_INITIAL_AI_TURNS = 3;
+export const YINYANG_PROFILE_PACK_CREDITS = 2;
+export const YINYANG_MEMBER_MONTHLY_CHARTS = 5;
+export const YINYANG_MEMBER_MONTHLY_DEEP_READS = 10;
+export const YINYANG_SUPPORTED_APP_LOCALES = 8;
 
 export type YinyangTierId =
-	'dailyDecree' | 'monthlyFree' | 'basicCredits' | 'fullReport' | 'monthlyMember';
+	'freeBase' | 'profilePack' | 'singleUnlock' | 'monthlyMember' | 'annualMember';
 
 export interface YinyangCatalogTier {
 	readonly id: YinyangTierId;
-	/** Catalog USD price (`null` for free tiers). Final pricing is confirmed at payment. */
+	/** Public USD reference price (`null` for the free base tier). Final pricing appears at checkout. */
 	readonly priceUsd: string | null;
-	readonly billingInterval: 'month' | null;
-	/** Target subpath inside `yinyang.memenow.xyz` for this tier's CTA. */
-	readonly appSubpath: string;
+	readonly billingInterval: 'month' | 'year' | null;
+	/** Optional public section anchor on `yinyang.memenow.xyz` for this tier's CTA. */
+	readonly appAnchor: YinyangAppAnchor;
 	readonly highlight?: boolean;
 }
 
 export const YINYANG_TIERS: ReadonlyArray<YinyangCatalogTier> = [
 	{
-		id: 'dailyDecree',
+		id: 'freeBase',
 		priceUsd: null,
 		billingInterval: null,
-		appSubpath: '/'
+		appAnchor: ''
 	},
 	{
-		id: 'monthlyFree',
-		priceUsd: null,
-		billingInterval: null,
-		appSubpath: '/analyze'
-	},
-	{
-		id: 'basicCredits',
+		id: 'profilePack',
 		priceUsd: '$3.99',
 		billingInterval: null,
-		appSubpath: '/pricing'
+		appAnchor: ''
 	},
 	{
-		id: 'fullReport',
+		id: 'singleUnlock',
 		priceUsd: '$5.99',
 		billingInterval: null,
-		appSubpath: '/pricing',
-		highlight: true
+		appAnchor: ''
 	},
 	{
 		id: 'monthlyMember',
-		priceUsd: '$9.99',
+		priceUsd: '$9.69',
 		billingInterval: 'month',
-		appSubpath: '/pricing'
+		appAnchor: '',
+		highlight: true
+	},
+	{
+		id: 'annualMember',
+		priceUsd: '$85.90',
+		billingInterval: 'year',
+		appAnchor: ''
 	}
 ];
 
-export type YinyangPlatformId = 'web' | 'ios' | 'mcp';
-export type YinyangPlatformStatus = 'live' | 'preparing' | 'staged';
+export type YinyangPlatformId = 'web' | 'ios' | 'chatgpt';
+export type YinyangPlatformStatus = 'live' | 'preparing';
 
 export interface YinyangPlatform {
 	readonly id: YinyangPlatformId;
@@ -71,11 +73,11 @@ export interface YinyangPlatform {
 export const YINYANG_PLATFORMS: ReadonlyArray<YinyangPlatform> = [
 	{ id: 'web', status: 'live' },
 	{ id: 'ios', status: 'preparing' },
-	{ id: 'mcp', status: 'staged' }
+	{ id: 'chatgpt', status: 'preparing' }
 ];
 
 /** Combine catalog price/routing facts with localized copy for `TierGrid`. */
-export function buildTierItems(locale: Locale, catalog: MessageSchema['catalog']): TierItem[] {
+export function buildTierItems(catalog: MessageSchema['catalog']): TierItem[] {
 	return YINYANG_TIERS.map((tier) => {
 		const copy = catalog.tiers[tier.id];
 		const priceLabel =
@@ -83,7 +85,9 @@ export function buildTierItems(locale: Locale, catalog: MessageSchema['catalog']
 				? catalog.freeLabel
 				: tier.billingInterval === 'month'
 					? `${tier.priceUsd}${catalog.perMonthSuffix}`
-					: tier.priceUsd;
+					: tier.billingInterval === 'year'
+						? `${tier.priceUsd}${catalog.perYearSuffix}`
+						: tier.priceUsd;
 		return {
 			id: tier.id,
 			badge: copy.badge,
@@ -93,7 +97,7 @@ export function buildTierItems(locale: Locale, catalog: MessageSchema['catalog']
 			features: copy.features,
 			highlight: tier.highlight,
 			ctaLabel: copy.cta,
-			ctaHref: yinyangAppHref(locale, tier.appSubpath)
+			ctaHref: yinyangAppHref(tier.appAnchor)
 		};
 	});
 }

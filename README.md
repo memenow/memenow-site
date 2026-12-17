@@ -8,8 +8,7 @@ The official website of [memenow](https://memenow.xyz) (`memenow LLC`) — an ed
 [SvelteKit](https://svelte.dev/) site deployed to
 [Cloudflare Workers](https://developers.cloudflare.com/workers/) via
 [`@sveltejs/adapter-cloudflare`](https://kit.svelte.dev/docs/adapter-cloudflare).
-The site is served in seven languages — `/zh` (Simplified Chinese), `/zh-TW` (Traditional Chinese), `/en`, `/ja`, `/ko`, `/es`, `/fr` — matching the
-YinYang Agent app (see the i18n note below).
+The site is served in seven languages — `/zh` (Simplified Chinese), `/zh-TW` (Traditional Chinese), `/en`, `/ja`, `/ko`, `/es`, `/fr` — while YinYang supports eight language and regional options including `zh-HK` (see the i18n note below).
 
 ## Requirements
 
@@ -56,15 +55,15 @@ All content routes live under a locale prefix (`/zh/…`, `/zh-TW/…`, `/en/…
 The bare legacy paths (`/`, `/products`, …) answer with a 302 to the negotiated locale;
 retired routes (`/products/quant`, `/disclaimer`) answer with a 301 to their replacement.
 
-| Path pattern                 | Purpose                                                                                  |
-| ---------------------------- | ---------------------------------------------------------------------------------------- |
-| `/[locale]`                  | Editorial home — company positioning, product approach, YinYang Agent showcase, access.  |
-| `/[locale]/products`         | Product & plans hub — YinYang Agent overview card & canonical 5-tier pricing (`#plans`). |
-| `/[locale]/products/yinyang` | YinYang Agent flagship deep dive (core features, method & comparison, platforms).        |
-| `/[locale]/company`          | Studio page (memenow LLC, Delaware; stats, product standards, timeline).                 |
-| `/[locale]/privacy`          | Privacy notice with at-a-glance summary & TOC (`noindex`).                               |
-| `/[locale]/terms`            | Terms of use with at-a-glance summary & TOC (`noindex`).                                 |
-| `/sitemap.xml`               | Prerendered XML sitemap; all locales with mutual hreflang alternates.                    |
+| Path pattern                 | Purpose                                                                                 |
+| ---------------------------- | --------------------------------------------------------------------------------------- |
+| `/[locale]`                  | Editorial home — company positioning, product approach, YinYang showcase, access.       |
+| `/[locale]/products`         | Product & plans hub — YinYang overview card & canonical 5-tier pricing (`#plans`).      |
+| `/[locale]/products/yinyang` | YinYang flagship deep dive (core features, method & comparison, boundaries, platforms). |
+| `/[locale]/company`          | Studio page (memenow LLC, Delaware; stats, product standards, timeline).                |
+| `/[locale]/privacy`          | Privacy notice with at-a-glance summary & TOC (`noindex`).                              |
+| `/[locale]/terms`            | Terms of use with at-a-glance summary & TOC (`noindex`).                                |
+| `/sitemap.xml`               | Prerendered XML sitemap; all locales with mutual hreflang alternates.                   |
 
 ## Project structure
 

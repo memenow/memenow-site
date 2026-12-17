@@ -18,7 +18,7 @@ export const ja: MessageSchema = {
 		scrollToContent: '下へスクロール',
 		navAriaLabel: 'メインナビゲーション',
 		brandHomeAriaLabel: 'memenow ホーム',
-		mastheadCta: 'YinYang Agent を開く',
+		mastheadCta: 'YinYang を開く',
 		footerTagline: 'あなたを理解する AI パートナー',
 		sponsorsLabel: 'スポンサー',
 		studioRegion: '米国デラウェア州',
@@ -39,72 +39,88 @@ export const ja: MessageSchema = {
 	catalog: {
 		freeLabel: '無料',
 		perMonthSuffix: '/月',
-		disclaimer: '決済画面の金額が最終です。',
+		perYearSuffix: '/年',
+		disclaimer: '最終的な金額と通貨は決済画面または App Store の表示に準じます。',
 		tiers: {
-			dailyDecree: {
-				badge: '毎日無料',
-				title: '日めくり籤',
-				summary: '当日の干支による目安。',
-				features: ['ログイン不要', '月間無料枠とは別'],
-				cta: '今日の一籤'
+			freeBase: {
+				badge: '基本無料',
+				title: '基本アカウント',
+				summary: '本命の基礎レポートと日々の時序。',
+				features: [
+					'本人基礎レポート（序と本命4章）と日主カード',
+					'設定タイムゾーンでの今日と7日間のリズム',
+					'初回本人命式に AI 質問3回付き、ローカル回答は無料'
+				],
+				cta: 'YinYang を開く'
 			},
-			monthlyFree: {
-				badge: '無料',
-				title: '月間無料鑑定',
-				summary: '毎月2回の基礎排盤。',
-				features: ['四柱・五行の平易な解説', '過去の年運照合', 'アカウント保存'],
-				cta: '命式を見る'
+			profilePack: {
+				badge: '都度追加',
+				title: '命式作成パック',
+				summary: '成人プロフィール枠を2件追加。',
+				features: [
+					'有効期限なし・同意済みの成人プロフィールを追加',
+					'初回本人命式と審査済み保護者向け命式は枠を消費しない'
+				],
+				cta: 'パックを見る'
 			},
-			basicCredits: {
-				badge: '回数追加',
-				title: '基本クレジット',
-				summary: '基礎鑑定を2回追加。',
-				features: ['有効期限なし・繰越可', '無料枠消費後に利用'],
-				cta: 'クレジットを見る'
-			},
-			fullReport: {
-				badge: '単発解放',
-				title: '完全レポート',
-				summary: '命式1件を永続解放。',
-				features: ['恋愛・仕事・健康・家庭の4章', '10年大運・年運と推論根拠', '共有用命式カード'],
-				cta: '完全レポートを解放'
+			singleUnlock: {
+				badge: '単発購入',
+				title: '単発購入',
+				summary: '確認済み本人命式の大運と年運。',
+				features: ['当該命式の大運と年運の2章を解放', '該当の大運・年運の有効期間内は継続閲覧可'],
+				cta: '大運・年運を解放'
 			},
 			monthlyMember: {
 				badge: '月額',
-				title: '月額メンバー',
-				summary: '継続的な時運と対話。',
-				features: ['日・週・月・年の時運追跡', '命式対話・定期テーマ更新', '各期5回の完全レポート'],
-				cta: '月額プランを見る'
+				title: '月額会員',
+				summary: 'テーマ深掘り、2人の鑑定、継続対話。',
+				features: [
+					'大運・年運に加え、4テーマの深掘り鑑定を毎月10回',
+					'毎月5件のプロフィール枠と相互同意による2人の鑑定',
+					'継続的な命式対話と任意の音声文字起こし'
+				],
+				cta: '月額会員を見る'
+			},
+			annualMember: {
+				badge: '年額',
+				title: '年額会員',
+				summary: '毎月同等の会員枠を12か月付与。',
+				features: [
+					'毎月5件のプロフィール枠と10回の深掘り鑑定を継続付与',
+					'大運・年運、2人の鑑定、継続対話をすべて含む'
+				],
+				cta: '年額会員を見る'
 			}
 		},
 		platforms: {
 			web: {
-				statusLabel: '公開中 · 7言語',
-				title: 'Web版',
-				body: 'yinyang.memenow.xyz。ブラウザで即利用。'
+				statusLabel: '公開中 · 8言語地域',
+				title: 'Web・ホーム画面アプリ',
+				body: 'yinyang.memenow.xyz。ブラウザで即利用でき、iPhone ホーム画面追加と汎用リマインダーに対応。'
 			},
 			ios: {
 				statusLabel: '開発中',
-				title: 'iPhoneネイティブ版',
-				body: '専用iOSアプリ。日常確認と通知。'
+				title: 'iPhone・iPad アプリ',
+				body: 'ネイティブアプリ。Apple サインイン、アプリ内課金、ローカル・プッシュ通知、背景プライバシー保護に対応。'
 			},
-			mcp: {
-				statusLabel: '計画中',
-				title: 'AIアシスタント連携',
-				body: 'お使いのAIツールと接続。'
+			chatgpt: {
+				statusLabel: '開発中',
+				title: 'ChatGPT 閲覧専用連携',
+				body: '同意のうえ ChatGPT 内で今日・今週・配信済みレポートを閲覧。生年月日の入力や決済はなく、随時解除可能。'
 			}
 		}
 	},
 	home: {
 		meta: {
 			title: 'memenow — あなたを理解する AI パートナー',
-			description: '独立してパーソナル AI 製品を開発する memenow LLC。代表作 YinYang Agent。',
+			description: '独立してパーソナル AI 製品を開発する memenow LLC。代表作 YinYang。',
 			ogTitle: 'memenow — あなたを理解する AI パートナー',
-			ogDescription: 'YinYang Agent：真太陽時排盤、完全レポート、時運サイクル、命式対話。'
+			ogDescription:
+				'YinYang：節気と候補命式の算出、多段階の時序、2人の鑑定、プライバシー分離対話。'
 		},
 		hero: {
 			title: 'あなたを理解する AI パートナー',
-			primaryCta: 'YinYang Agent を見る',
+			primaryCta: 'YinYang を見る',
 			secondaryCta: '直接開く'
 		},
 		approach: {
@@ -112,48 +128,48 @@ export const ja: MessageSchema = {
 			beliefs: [
 				{
 					num: '01',
-					title: '文脈の継続',
-					body: '前回の続きから話せる。'
+					title: 'ルール計算を優先',
+					body: '独立した計算エンジンで四柱と時序を算出し、出生時刻が不明なまま推測しない。'
 				},
 				{
 					num: '02',
 					title: '根拠の提示',
-					body: '結論と推論の筋道を併記。'
+					body: '平易な言葉とあわせて、対応する干支と流派の根拠を明示。'
 				},
 				{
 					num: '03',
-					title: 'データ管理',
-					body: '私的領域に保存。随時出力・削除。'
+					title: 'プライバシー主権',
+					body: '追跡ゼロ・項目別同意。生辰は執筆モデルへ渡さず、随時出力・削除が可能。'
 				}
 			]
 		},
 		flagship: {
-			title: 'YinYang Agent',
-			kicker: '四柱排盤 · 時運サイクル · 命式対話',
-			meta: 'yinyang.memenow.xyz · 7言語',
+			title: 'YinYang',
+			kicker: '四柱排盤 · 多段階の時序 · プライバシー分離対話',
+			meta: 'yinyang.memenow.xyz · 8言語地域',
 			pillars: [
 				{
 					num: '01',
-					title: '真太陽時排盤',
-					body: '出生地と節気で算出し、過去年運から照合。'
+					title: '節気と候補命式',
+					body: '西暦・旧暦閏月、歴史タイムゾーンと真太陽時。時刻不明時は全候補の共通点のみ出力。'
 				},
 				{
 					num: '02',
-					title: '4章完全レポート',
-					body: '恋愛・仕事・健康・家庭、大運・年運付き。'
+					title: '本命から日々のリズムへ',
+					body: '無料の本命4章と日主カードから、大運・年運・7日間の予定確認まで連動。'
 				},
 				{
 					num: '03',
-					title: '時運サイクル',
-					body: '日・週・月・年のリズムを追跡。'
+					title: '深掘り・2人の鑑定・音声入力',
+					body: '仕事・お金・恋愛・コンディションの深掘り、相互同意の2人の鑑定、任意の音声文字起こし。'
 				},
 				{
 					num: '04',
-					title: '命式対話',
-					body: '保存命式で質問、テーマ別定期更新。'
+					title: 'プライバシー分離と汎用通知',
+					body: '生辰や過去フィードバックは AI 執筆モデルへ送信しない。ロック画面通知に鑑定内容を出さない。'
 				}
 			],
-			cta: '命式を見る',
+			cta: 'YinYang を開く',
 			detailLink: '詳細'
 		},
 		access: {
@@ -161,61 +177,62 @@ export const ja: MessageSchema = {
 			items: [
 				{
 					num: '無料',
-					title: '日めくり籤と月間枠',
-					body: '日めくり籤はログイン不要。ログイン後、毎月2回無料。'
+					title: '基礎レポートと日々の時序',
+					body: '本命4章・日主カード・今日と7日間のリズム・AI 質問3回とローカル回答が無料。'
 				},
 				{
 					num: '有料',
-					title: '都度または月額',
-					body: 'クレジット $3.99 · 完全レポート $5.99 · 月額 $9.99/月。'
+					title: '都度解放または会員',
+					body: 'パック $3.99 · 単発 $5.99 · 月額 $9.69/月 · 年額 $85.90/年。'
 				},
 				{
 					num: '環境',
-					title: 'Web版公開中',
-					body: '7言語対応。iPhone版とAI連携を開発中。'
+					title: 'Web 公開中・マルチ展開',
+					body: 'Web・ホーム画面アプリは8言語地域対応。iPhone/iPad と ChatGPT 連携を開発中。'
 				}
 			],
 			cta: 'プランと料金',
-			detailLink: 'YinYang Agent 詳細'
+			detailLink: 'YinYang 詳細'
 		}
 	},
 	products: {
 		meta: {
 			title: '製品とプラン — memenow',
-			description: 'YinYang Agent のプランと公開料金。',
+			description: 'YinYang のプラン、利用枠、公開参考料金。',
 			ogTitle: '製品とプラン — memenow',
-			ogDescription: '日めくり籤、月間無料鑑定、クレジット、完全レポート、月額メンバー。'
+			ogDescription: '基本アカウント、命式作成パック、単発購入、月額会員、年額会員。'
 		},
 		hero: {
 			title: '製品とプラン',
-			primaryCta: '命式を見る',
+			primaryCta: 'YinYang を開く',
 			secondaryCta: '詳細'
 		},
 		yinyang: {
-			title: 'YinYang Agent',
-			status: '公開中 · 7言語',
-			summary: '四柱排盤、時運追跡、命式対話。',
-			tags: ['真太陽時排盤', '完全レポート', '時運サイクル', '命式対話'],
+			title: 'YinYang',
+			status: '公開中 · 8言語地域',
+			summary: '四柱と大運で節目をたどり、日々の時序とあわせてプライバシー分離環境で対話する。',
+			tags: ['節気と候補命式', '本命と大運・年運', '2人の鑑定と深掘り', 'プライバシー分離対話'],
 			primaryCta: 'アプリを開く',
-			detailLink: '推論方法'
+			detailLink: '製品と方法'
 		},
 		plans: {
 			title: 'プランと料金',
-			cta: '料金ページへ',
-			libraryLink: '八字資料集'
+			cta: 'YinYang を開く',
+			sampleLink: 'まずは鑑定例を見る'
 		}
 	},
 	productYinyang: {
 		meta: {
-			title: 'YinYang Agent — memenow',
-			description: '真太陽時排盤、二視点読解、時運サイクル、命式対話。',
-			ogTitle: 'YinYang Agent — 動静のあいだに、時がある',
-			ogDescription: '真太陽時排盤、完全レポート、時運サイクル、命式対話。'
+			title: 'YinYang — memenow',
+			description:
+				'生まれた日から今日までをひもとく：節気と候補命式、多段階の時序、2人の鑑定、プライバシー分離対話。',
+			ogTitle: 'YinYang — 生まれた日から、今日までをひもとく',
+			ogDescription: '節気と候補命式、子平・盲派の二根拠、多段階の時序、プライバシー分離対話。'
 		},
 		hero: {
-			title: '動静のあいだに、時がある',
-			lede: '真太陽時排盤、子平・盲派の二視点、時運サイクル、命式対話。',
-			primaryCta: '命式を見る',
+			title: '生まれた日から、今日までをひもとく',
+			lede: '節気と候補命式、子平・盲派の二根拠、多段階の時序、2人の鑑定、プライバシー分離対話。',
+			primaryCta: 'YinYang を開く',
 			secondaryCta: 'プランと料金'
 		},
 		reading: {
@@ -223,66 +240,91 @@ export const ja: MessageSchema = {
 			highlights: [
 				{
 					num: '01',
-					title: '排盤と解説',
-					body: '干支・通変星と平易な解説を並置。'
+					title: '排盤と時刻不明への対応',
+					body: '西暦・旧暦閏月、歴史タイムゾーンと任意の真太陽時に対応。時刻が曖昧な場合は全候補を算出し共通結論のみ残す。'
 				},
 				{
 					num: '02',
-					title: '4章完全レポート',
-					body: '恋愛・仕事・健康・家庭、大運と共有カード。'
+					title: '本命と多段階の時序',
+					body: '無料の序・本命4章と20種の日主カード。大運・年運・月運からタイムゾーン別の7日間リズムと返信下書きまで接続。'
 				},
 				{
 					num: '03',
-					title: '時運サイクル',
-					body: '5領域の流れを日・週・月・年で追跡。'
+					title: 'テーマ深掘りと2人の鑑定',
+					body: '仕事・お金・恋愛・コンディションの月間深掘り鑑定に加え、成人同士の相互同意による2人の鑑定と他者プロフィール管理に対応。'
 				},
 				{
 					num: '04',
-					title: '対話と資料集',
-					body: '保存命式で質問、内蔵の八字資料集付き。'
+					title: '対話・音声入力・汎用通知',
+					body: '命式や時序に沿って質問でき、音声文字起こしを下書き編集後に送信。ロック画面に鑑定内容を出さない定時リマインダーに対応。'
 				}
 			]
 		},
 		method: {
 			title: '推論方法',
-			lede: '節気排盤 → 子平・盲派の二視点 → 過去年運の照合。',
+			lede: '西暦旧暦と節気の算出 → 子平・盲派の二流派根拠 → 候補一致と過去照合。',
 			comparison: {
-				caption: 'YinYang Agent と汎用 AI の比較',
+				caption: 'YinYang と汎用 AI の比較',
 				genericLabel: '汎用 AI チャット',
-				yinyangLabel: 'YinYang Agent',
+				yinyangLabel: 'YinYang',
 				rows: [
 					{
-						feature: '排盤',
-						generic: '時差や節気境界を落としやすい',
-						yinyang: '出生地の真太陽時＋天文節気'
-					},
-					{
-						feature: '分析',
-						generic: '一度きりの汎用文言',
-						yinyang: '子平調候＋盲派格局'
+						feature: '排盤と時刻',
+						generic: '節気境界や時差を落とし、不明時刻も推測で埋める',
+						yinyang: '天文節気と歴史タイムゾーンで算出し、時刻不明時は候補一致のみ出力'
 					},
 					{
 						feature: '根拠',
-						generic: '結論のみで出典なし',
-						yinyang: '推論過程＋内蔵八字資料集'
+						generic: '一度きりの汎用文言で出典なし',
+						yinyang: '子平調候と盲派格局の根拠を各節へ対応付け'
 					},
 					{
-						feature: '照合',
-						generic: '聞き方で内容がぶれる',
-						yinyang: '過去の節目年を先に確認'
+						feature: 'プライバシー分離',
+						generic: '生年月日や会話全文を外部モデルへ直接送信',
+						yinyang: '生辰と過去フィードバックを執筆モデルへ渡さず、定型境界はローカル応答'
 					},
 					{
-						feature: '継続',
-						generic: '閉じると最初から',
-						yinyang: '命式を保存し時運・対話へ連動'
+						feature: '時間尺度',
+						generic: '単発の対話で周期の連続性がない',
+						yinyang: '本命・10年大運・年運・月運・7日間リズムを一貫接続'
+					},
+					{
+						feature: '同意とデータ',
+						generic: '保存範囲や外部連携の権限が曖昧',
+						yinyang: 'AI・音声・通知を個別同意。履歴消去・暗号化出力・即時削除に対応'
 					}
 				]
 			}
 		},
+		boundaries: {
+			title: 'プライバシーと境界',
+			items: [
+				{
+					num: '01',
+					title: 'モデルへ生辰を渡さない',
+					body: '生の生年月日、座標、過去フィードバックは AI 執筆モデルへ送信せず、推論ログや共有キャッシュを残さない。'
+				},
+				{
+					num: '02',
+					title: '項目別の明示同意',
+					body: '外部 AI 対話、音声文字起こし、リマインダーは独立スイッチで制御。録音音声と未送信下書きは保存しない。'
+				},
+				{
+					num: '03',
+					title: '成人利用と保護者枠の分離',
+					body: 'アカウントは成人限定。審査済みの保護者枠はルールベースの配慮案内のみ提供し、AI・共有・外部連携から遮断。'
+				},
+				{
+					num: '04',
+					title: '出力と即時凍結削除',
+					body: '会話履歴は随時消去可能。再認証後の期限付き暗号化出力と、セッション・通知・外部認可を即時停止する削除手続きに対応。'
+				}
+			]
+		},
 		platforms: {
 			title: '対応環境',
 			plansCta: 'プランと料金',
-			libraryLink: '八字資料集'
+			sampleLink: 'まずは鑑定例を見る'
 		}
 	},
 	company: {
@@ -290,7 +332,7 @@ export const ja: MessageSchema = {
 			title: '会社情報 — memenow',
 			description: '2024年米国デラウェア州設立。パーソナル AI を独立開発する memenow LLC。',
 			ogTitle: 'memenow について',
-			ogDescription: '独立 AI 製品会社 memenow LLC。代表作 YinYang Agent。'
+			ogDescription: '独立 AI 製品会社 memenow LLC。代表作 YinYang。'
 		},
 		hero: {
 			title: 'memenow について',
@@ -305,9 +347,9 @@ export const ja: MessageSchema = {
 				jurisdictionValue: 'デラウェア',
 				jurisdictionLabel: '登記地',
 				jurisdictionDesc: '米国 LLC。',
-				localeCount: '7',
-				localeLabel: '言語',
-				localeDesc: '簡・繁・英・日・韓・西・仏。'
+				localeCount: '8',
+				localeLabel: '製品言語',
+				localeDesc: '簡・繁（台/港）・英・日・韓・西・仏。'
 			}
 		},
 		principles: {
@@ -325,13 +367,13 @@ export const ja: MessageSchema = {
 				},
 				{
 					num: '03',
-					title: '邪魔をしない',
-					body: 'ポップアップなし、明暗テーマ対応。'
+					title: '境界を守る',
+					body: 'ポップアップなし、項目別同意、明暗テーマ対応。'
 				},
 				{
 					num: '04',
 					title: '追跡ゼロ',
-					body: 'サイト解析なし。アプリデータは随時出力・削除。'
+					body: 'サイト解析なし。アプリも広告追跡なしで随時出力・削除。'
 				}
 			]
 		},
@@ -346,13 +388,13 @@ export const ja: MessageSchema = {
 				},
 				{
 					year: '2025',
-					title: 'YinYang Agent 公開',
-					body: 'Web版リリース。節気排盤と二視点読解。'
+					title: '初期 Web 版公開',
+					body: '節気排盤と子平・盲派の二視点読解をリリース。'
 				},
 				{
 					year: '2026',
-					title: '7言語とマルチ展開',
-					body: '7言語と公開プラン整備。iPhone版・AI連携を開発中。'
+					title: 'YinYang 再構築とマルチ展開',
+					body: '独立排盤・生辰非送信 AI 分離・8言語地域対応を整備し、iPhone/iPad と ChatGPT 閲覧専用連携を開発中。'
 				}
 			]
 		}
@@ -363,7 +405,7 @@ export const ja: MessageSchema = {
 			description: 'memenow.xyz のプライバシー方針。'
 		},
 		hero: {
-			updated: '2026-11-24 更新',
+			updated: '2026-12-16 更新',
 			title: 'プライバシーポリシー',
 			lede: '広告・解析スクリプトなし。表示設定のみ端末保存。'
 		},
@@ -371,11 +413,11 @@ export const ja: MessageSchema = {
 		summaryPoints: [
 			'第三者の広告・追跡スクリプトなし。',
 			'テーマ・動き設定は端末内のみに保存。',
-			'出力・削除は privacy@memenow.xyz へ。'
+			'YinYang はアプリ内で同意撤回・暗号化出力・削除に対応。privacy@memenow.xyz へも請求可。'
 		],
 		scope: {
 			title: '適用範囲',
-			body: '<strong>memenow LLC</strong> 運営の <strong>memenow.xyz</strong> 公開ページに適用。YinYang Agent は別途アプリ内規定を持ちます。'
+			body: '<strong>memenow LLC</strong> 運営の <strong>memenow.xyz</strong> 公開ページに適用。YinYang はアプリ内に個別のプライバシー説明、同意管理、出力・削除機能を備えます。'
 		},
 		data: {
 			title: '端末保存とログ',
@@ -393,24 +435,24 @@ export const ja: MessageSchema = {
 			description: 'memenow.xyz の利用規約。'
 		},
 		hero: {
-			updated: '2026-11-24 更新',
+			updated: '2026-12-16 更新',
 			title: '利用規約',
-			lede: '適用範囲、文化的参照の位置づけと権利帰属。'
+			lede: '適用範囲、成人対象、文化的参照の位置づけと権利帰属。'
 		},
 		summaryTitle: '要点',
 		summaryPoints: [
-			'四柱推命は文化的参考であり、医療・法律・財務助言ではありません。',
-			'個人鑑定は永続的に閲覧・保存・非商用共有できます。',
+			'YinYang アカウントは成人対象。四柱推命は文化的参考であり、医療・法律・財務助言ではありません。',
+			'個人鑑定、日主カード、有効期間内のレポートは個人保存および非商用共有に利用できます。',
 			'連絡先：hello@memenow.xyz / support@memenow.xyz。'
 		],
 		scope: {
 			title: '適用範囲',
-			body: '<strong>memenow LLC</strong> 運営の <strong>memenow.xyz</strong> 公開ページに適用。YinYang Agent には個別の規約・返金規定があります。'
+			body: '<strong>memenow LLC</strong> 運営の <strong>memenow.xyz</strong> 公開ページに適用。YinYang には個別の利用説明、資格要件、返金規定があります。'
 		},
 		disclaimer: {
 			title: '文化的参照とAI支援',
 			p1: '四柱推命・五行は伝統文化に基づく自己省察の参考であり、<strong>医療・心理・法律・財務助言に代わるものではありません</strong>。',
-			p2: '命式データとAI支援による解釈であり将来を保証しません。現実の判断はご自身の責任です。'
+			p2: 'ルール算出の命式事実と任意のAI支援による解釈であり将来を保証しません。現実の判断はご自身の責任です。'
 		},
 		warranty: {
 			title: '現状有姿',
@@ -422,8 +464,8 @@ export const ja: MessageSchema = {
 		},
 		ip: {
 			title: '権利帰属',
-			p1: '「memenow」「YinYang Agent」の商標・デザインは memenow LLC に帰属します。',
-			p2: '生成された個人鑑定・完全レポートは閲覧・保存・非商用共有に永続利用できます。'
+			p1: '「memenow」「YinYang」の商標・デザインは memenow LLC に帰属します。',
+			p2: 'YinYang で生成された個人鑑定、日主カード、有効期間内のレポートはご本人の閲覧・保存・非商用共有に利用できます。'
 		},
 		law: {
 			title: '準拠法',

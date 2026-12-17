@@ -18,7 +18,7 @@ export const en: MessageSchema = {
 		scrollToContent: 'Scroll down',
 		navAriaLabel: 'Primary navigation',
 		brandHomeAriaLabel: 'memenow home',
-		mastheadCta: 'Open YinYang Agent',
+		mastheadCta: 'Open YinYang',
 		footerTagline: 'An AI companion that knows you',
 		sponsorsLabel: 'Sponsors',
 		studioRegion: 'Delaware, USA',
@@ -39,80 +39,91 @@ export const en: MessageSchema = {
 	catalog: {
 		freeLabel: 'Free',
 		perMonthSuffix: '/mo',
-		disclaimer: 'Final prices appear at checkout.',
+		perYearSuffix: '/yr',
+		disclaimer: 'Final prices and currency appear at checkout or in the App Store.',
 		tiers: {
-			dailyDecree: {
-				badge: 'Daily free',
-				title: 'Daily Decree',
-				summary: 'Daily note from today’s pillars.',
-				features: ['No sign-in', 'Outside monthly quota'],
-				cta: 'Today’s decree'
-			},
-			monthlyFree: {
-				badge: 'Free',
-				title: 'Monthly Free',
-				summary: '2 base readings each month.',
-				features: ['Four Pillars & elements in plain text', 'Past-year check', 'Saved to account'],
-				cta: 'Read my chart'
-			},
-			basicCredits: {
-				badge: 'Top-up',
-				title: 'Basic Credits',
-				summary: 'Adds 2 extra base readings.',
-				features: ['Never expires, rolls over', 'Used after monthly quota'],
-				cta: 'View credits'
-			},
-			fullReport: {
-				badge: 'One-time',
-				title: 'Full Report',
-				summary: 'Single-chart permanent unlock.',
+			freeBase: {
+				badge: 'Free base',
+				title: 'Base Account',
+				summary: 'Personal birth-chart report and daily rhythm.',
 				features: [
-					'Love, Career, Health, Family chapters',
-					'10-year cycles, annual forecast & reasoning',
-					'Shareable chart card'
+					'Introduction, 4 birth-chart chapters, and Portrait preview',
+					'Today and 7-day timing in your selected time zone',
+					'3 free AI turns on your chart plus rule-based local answers'
 				],
-				cta: 'Unlock Full Report'
+				cta: 'Open YinYang'
+			},
+			profilePack: {
+				badge: 'Top-up',
+				title: 'Profile Credit Pack',
+				summary: 'Adds 2 adult profile credits.',
+				features: [
+					'Never expires; add consented adult profiles anytime',
+					'First self chart and approved guardian charts use 0 credits'
+				],
+				cta: 'View credit pack'
+			},
+			singleUnlock: {
+				badge: 'One-time',
+				title: 'One-Time Unlock',
+				summary: 'Ten-year cycle and annual outlook for one chart.',
+				features: [
+					'Unlocks both period chapters for your confirmed self chart',
+					'Readable throughout the active year and decade period'
+				],
+				cta: 'Unlock period report'
 			},
 			monthlyMember: {
 				badge: 'Monthly',
-				title: 'Monthly Member',
-				summary: 'Ongoing timing & chart chat.',
+				title: 'Monthly Membership',
+				summary: 'Deep topical reads, paired readings, and ongoing chat.',
 				features: [
-					'Daily, weekly, monthly & annual cycles',
-					'Chart dialogue + topic updates',
-					'5 Full Reports per cycle'
+					'Ten-year cycle, annual outlook, and 10 deep reads/mo across 4 topics',
+					'5 profile credits/mo plus mutual-consent paired readings',
+					'Ongoing chart dialogue and optional voice dictation'
 				],
-				cta: 'View membership'
+				cta: 'View monthly plan'
+			},
+			annualMember: {
+				badge: 'Annual',
+				title: 'Annual Membership',
+				summary: 'Monthly member allowances across 12 months.',
+				features: [
+					'5 profile credits and 10 deep reads issued every month',
+					'Includes period reports, paired readings, and ongoing chat'
+				],
+				cta: 'View annual plan'
 			}
 		},
 		platforms: {
 			web: {
-				statusLabel: 'Live · 7 languages',
-				title: 'Web',
-				body: 'yinyang.memenow.xyz — open in any browser.'
+				statusLabel: 'Live · 8 locales',
+				title: 'Web & Home Screen App',
+				body: 'yinyang.memenow.xyz — open in any browser, add to iPhone Home Screen, and receive generic reminders.'
 			},
 			ios: {
 				statusLabel: 'In development',
-				title: 'iPhone app',
-				body: 'Native iOS app for daily checks and alerts.'
+				title: 'iPhone & iPad App',
+				body: 'Native app with Sign in with Apple, in-app purchases, local and push reminders, and background privacy cover.'
 			},
-			mcp: {
-				statusLabel: 'Planned',
-				title: 'AI links',
-				body: 'Connect charts to your daily AI tools.'
+			chatgpt: {
+				statusLabel: 'In development',
+				title: 'ChatGPT Read-Only App',
+				body: 'Read today, this week, and delivered reports in ChatGPT with explicit consent. No birth entry or checkout; disconnect anytime.'
 			}
 		}
 	},
 	home: {
 		meta: {
 			title: 'memenow — An AI companion that knows you',
-			description: 'memenow LLC builds personal AI products, starting with YinYang Agent.',
+			description: 'memenow LLC builds personal AI products, starting with YinYang.',
 			ogTitle: 'memenow — An AI companion that knows you',
-			ogDescription: 'YinYang Agent: solar-time charts, Full Reports, Timing Cycles, and chat.'
+			ogDescription:
+				'YinYang: solar-term charting, multi-scale timing, paired readings, and privacy-isolated dialogue.'
 		},
 		hero: {
 			title: 'An AI companion that knows you',
-			primaryCta: 'Explore YinYang Agent',
+			primaryCta: 'Explore YinYang',
 			secondaryCta: 'Open app'
 		},
 		approach: {
@@ -120,48 +131,48 @@ export const en: MessageSchema = {
 			beliefs: [
 				{
 					num: '01',
-					title: 'Long-term memory',
-					body: 'Keeps context across sessions.'
+					title: 'Rule-based charting',
+					body: 'An independent engine calculates pillars and timing without guessing missing birth hours.'
 				},
 				{
 					num: '02',
 					title: 'Show the work',
-					body: 'Reasoning alongside every answer.'
+					body: 'Every section cites its pillars and school evidence alongside plain language.'
 				},
 				{
 					num: '03',
-					title: 'Your data',
-					body: 'Private space. Export or delete anytime.'
+					title: 'Your data, your terms',
+					body: 'Zero ad tracking, granular consent, no birth data in AI prompts, and export or deletion anytime.'
 				}
 			]
 		},
 		flagship: {
-			title: 'YinYang Agent',
-			kicker: 'Four Pillars · Timing Cycles · Chart Dialogue',
-			meta: 'yinyang.memenow.xyz · 7 languages',
+			title: 'YinYang',
+			kicker: 'Four Pillars · Multi-Scale Timing · Private Dialogue',
+			meta: 'yinyang.memenow.xyz · 8 locales',
 			pillars: [
 				{
 					num: '01',
-					title: 'Solar-time charts',
-					body: 'Birthplace & solar terms, checked on past years.'
+					title: 'Solar-term & candidate charts',
+					body: 'Gregorian, lunar leap months, historical time zones, and optional solar time; keeps only shared facts when birth time is unsure.'
 				},
 				{
 					num: '02',
-					title: 'Full Report',
-					body: 'Love, Career, Health, Family + 10-year cycles.'
+					title: 'Birth chart to daily rhythm',
+					body: 'Free 4-chapter birth reading and Portrait, extending across ten-year cycles, annual outlooks, and 7-day schedules.'
 				},
 				{
 					num: '03',
-					title: 'Timing Cycles',
-					body: 'Daily, weekly, monthly, and annual shifts.'
+					title: 'Deep reads, paired charts & voice',
+					body: 'Career, Finances, Relationships, and Energy deep reads, mutual-consent paired readings, and optional voice dictation.'
 				},
 				{
 					num: '04',
-					title: 'Chart dialogue',
-					body: 'Follow-ups on saved charts + topic updates.'
+					title: 'Privacy isolation & generic alerts',
+					body: 'Birth details and past feedback never reach writing models; lock-screen alerts carry no chart or reading text.'
 				}
 			],
-			cta: 'Read my chart',
+			cta: 'Open YinYang',
 			detailLink: 'Details'
 		},
 		access: {
@@ -169,61 +180,70 @@ export const en: MessageSchema = {
 			items: [
 				{
 					num: 'Free',
-					title: 'Daily & monthly quota',
-					body: 'Daily Decree without sign-in; 2 base readings/mo signed in.'
+					title: 'Base report & daily timing',
+					body: '4 birth-chart chapters, Portrait preview, daily/weekly rhythm, 3 AI turns, and local rule-based answers.'
 				},
 				{
 					num: 'Paid',
-					title: 'Per chart or monthly',
-					body: 'Credits $3.99 · Full Report $5.99 · Member $9.99/mo.'
+					title: 'Credits, unlock, or membership',
+					body: 'Pack $3.99 · Unlock $5.99 · Monthly $9.69/mo · Annual $85.90/yr.'
 				},
 				{
 					num: 'Platforms',
-					title: 'Live on web',
-					body: '7 languages live; iPhone app and AI links in progress.'
+					title: 'Web live, multi-platform ahead',
+					body: '8 locales on Web and Home Screen App; iPhone/iPad and read-only ChatGPT in development.'
 				}
 			],
 			cta: 'Plans & pricing',
-			detailLink: 'YinYang Agent details'
+			detailLink: 'YinYang details'
 		}
 	},
 	products: {
 		meta: {
 			title: 'Products & Plans — memenow',
-			description: 'YinYang Agent plans and public pricing.',
+			description: 'YinYang plans, allowances, and public reference pricing.',
 			ogTitle: 'Products & Plans — memenow',
-			ogDescription: 'Daily Decree, Monthly Free, Basic Credits, Full Report, and Monthly Member.'
+			ogDescription:
+				'Base Account, Profile Credit Pack, One-Time Unlock, Monthly Membership, and Annual Membership.'
 		},
 		hero: {
 			title: 'Products & Plans',
-			primaryCta: 'Read my chart',
+			primaryCta: 'Open YinYang',
 			secondaryCta: 'Details'
 		},
 		yinyang: {
-			title: 'YinYang Agent',
-			status: 'Live · 7 languages',
-			summary: 'Four Pillars charts, timing tracking, and chart dialogue.',
-			tags: ['Solar-time charts', 'Full Report', 'Timing Cycles', 'Chart dialogue'],
+			title: 'YinYang',
+			status: 'Live · 8 locales',
+			summary:
+				'Trace turning points through BaZi and ten-year cycles, then talk through today in a privacy-isolated workspace.',
+			tags: [
+				'Solar-term & candidate charts',
+				'Birth chart to annual cycles',
+				'Paired & topical deep reads',
+				'Privacy-isolated dialogue'
+			],
 			primaryCta: 'Open app',
-			detailLink: 'Method'
+			detailLink: 'Product & method'
 		},
 		plans: {
 			title: 'Plans & Pricing',
-			cta: 'Go to pricing',
-			libraryLink: 'BaZi Library'
+			cta: 'Open YinYang',
+			sampleLink: 'Read a sample'
 		}
 	},
 	productYinyang: {
 		meta: {
-			title: 'YinYang Agent — memenow',
-			description: 'Solar-time charts, dual-school reading, Timing Cycles, and chat.',
-			ogTitle: 'YinYang Agent — Timing in motion and stillness',
-			ogDescription: 'Solar-time charts, Full Report, Timing Cycles, and chart dialogue.'
+			title: 'YinYang — memenow',
+			description:
+				'From birth to today: solar-term candidate charting, multi-scale timing, paired readings, and privacy-isolated dialogue.',
+			ogTitle: 'YinYang — From birth to today',
+			ogDescription:
+				'Solar-term & candidate charts, Ziping & Mangpai evidence, multi-scale timing, and privacy-isolated dialogue.'
 		},
 		hero: {
-			title: 'Timing in motion and stillness',
-			lede: 'Solar-time charts, Ziping & Mangpai dual reading, Timing Cycles, and chat.',
-			primaryCta: 'Read my chart',
+			title: 'From birth to today',
+			lede: 'Solar-term candidate charts, Ziping & Mangpai evidence, multi-scale timing, paired readings, and privacy-isolated dialogue.',
+			primaryCta: 'Open YinYang',
 			secondaryCta: 'Plans & pricing'
 		},
 		reading: {
@@ -231,66 +251,91 @@ export const en: MessageSchema = {
 			highlights: [
 				{
 					num: '01',
-					title: 'Chart & reading',
-					body: 'Pillars and Ten Gods alongside plain text.'
+					title: 'Charting & uncertain birth times',
+					body: 'Gregorian and lunar calendars with leap months, historical time zones, and optional solar longitude; computes all candidate charts when time is unsure.'
 				},
 				{
 					num: '02',
-					title: 'Four-chapter report',
-					body: 'Love, Career, Health, Family + cycles and share card.'
+					title: 'Birth chart & multi-scale timing',
+					body: 'Free introduction, 4 birth chapters, and 20 Day Master portraits; connects ten-year cycles, annual outlooks, and 7-day timing with unsent reply drafts.'
 				},
 				{
 					num: '03',
-					title: 'Timing Cycles',
-					body: 'Daily to annual tracking across five life areas.'
+					title: 'Deep reads & paired comparison',
+					body: 'Monthly deep reads across Career, Finances, Relationships, and Energy, plus mutual-consent paired readings and other adult profiles.'
 				},
 				{
 					num: '04',
-					title: 'Dialogue & library',
-					body: 'Ask on saved charts; built-in BaZi Library.'
+					title: 'Dialogue, dictation & reminders',
+					body: 'Ask follow-ups tied to chart facts or timing, dictate editable drafts by voice, and enable generic lock-screen reminders.'
 				}
 			]
 		},
 		method: {
 			title: 'Method',
-			lede: 'Solar-term chart → Ziping & Mangpai dual analysis → past-year check.',
+			lede: 'Solar-term & calendar math → Ziping & Mangpai school evidence → candidate consensus & past check.',
 			comparison: {
-				caption: 'YinYang Agent vs. generic AI',
+				caption: 'YinYang vs. generic AI',
 				genericLabel: 'Generic AI chat',
-				yinyangLabel: 'YinYang Agent',
+				yinyangLabel: 'YinYang',
 				rows: [
 					{
-						feature: 'Charting',
-						generic: 'Misses birthplace time & solar cutoffs',
-						yinyang: 'Birthplace solar time + astronomical terms'
+						feature: 'Charting & hour',
+						generic: 'Misses solar cutoffs and guesses missing birth hours',
+						yinyang: 'Solar terms & historical time zones; keeps only candidate consensus'
 					},
 					{
-						feature: 'Analysis',
-						generic: 'One-shot generic copy',
-						yinyang: 'Ziping balance + Mangpai structure'
+						feature: 'Evidence',
+						generic: 'One-shot generic copy with no citations',
+						yinyang: 'Ziping balance & Mangpai structure linked to every section'
 					},
 					{
-						feature: 'Basis',
-						generic: 'Answers without sources',
-						yinyang: 'Full reasoning trace + BaZi Library'
+						feature: 'Privacy boundary',
+						generic: 'Sends raw birth data and full chats to external models',
+						yinyang: 'Birth details & past feedback excluded from AI writing; local rules first'
 					},
 					{
-						feature: 'Calibration',
-						generic: 'Contradicts itself when rephrased',
-						yinyang: 'Verifies key past years first'
+						feature: 'Time scales',
+						generic: 'Single-turn chat without cycle continuity',
+						yinyang: 'Connects birth chart, 10-year cycles, years, months, and 7-day rhythm'
 					},
 					{
-						feature: 'Continuity',
-						generic: 'Resets when the tab closes',
-						yinyang: 'Saved charts linked to cycles & chat'
+						feature: 'Consent & data',
+						generic: 'Unclear retention and cross-app permissions',
+						yinyang: 'Separate toggles for AI, voice, and alerts; clear, export, or delete anytime'
 					}
 				]
 			}
 		},
+		boundaries: {
+			title: 'Privacy & Boundaries',
+			items: [
+				{
+					num: '01',
+					title: 'Zero birth data in AI',
+					body: 'Raw birth dates, coordinates, and past feedback never reach writing models, with inference logging and shared caching off.'
+				},
+				{
+					num: '02',
+					title: 'Separate explicit consent',
+					body: 'External AI dialogue, voice dictation, and reminders use independent toggles; audio and unsent drafts are never stored.'
+				},
+				{
+					num: '03',
+					title: 'Adult & guardian separation',
+					body: 'Accounts are adults-only; reviewed guardian profiles receive rule-based care notes only and stay isolated from AI, sharing, and external apps.'
+				},
+				{
+					num: '04',
+					title: 'Export & immediate freeze deletion',
+					body: 'Clear chat history anytime, download a short-lived encrypted export after fresh sign-in, or delete to immediately freeze sessions, alerts, and grants.'
+				}
+			]
+		},
 		platforms: {
 			title: 'Platforms',
 			plansCta: 'Plans & pricing',
-			libraryLink: 'BaZi Library'
+			sampleLink: 'Read a sample'
 		}
 	},
 	company: {
@@ -298,7 +343,7 @@ export const en: MessageSchema = {
 			title: 'Company — memenow',
 			description: 'memenow LLC, founded in 2024 in Delaware, builds personal AI products.',
 			ogTitle: 'About memenow',
-			ogDescription: 'Independent AI company memenow LLC, makers of YinYang Agent.'
+			ogDescription: 'Independent AI company memenow LLC, makers of YinYang.'
 		},
 		hero: {
 			title: 'About memenow',
@@ -313,9 +358,9 @@ export const en: MessageSchema = {
 				jurisdictionValue: 'Delaware',
 				jurisdictionLabel: 'Jurisdiction',
 				jurisdictionDesc: 'US LLC.',
-				localeCount: '7',
-				localeLabel: 'Languages',
-				localeDesc: 'ZH, ZH-TW, EN, JA, KO, ES, FR.'
+				localeCount: '8',
+				localeLabel: 'Product locales',
+				localeDesc: 'ZH-CN, ZH-TW, ZH-HK, EN, JA, KO, ES, FR.'
 			}
 		},
 		principles: {
@@ -333,13 +378,13 @@ export const en: MessageSchema = {
 				},
 				{
 					num: '03',
-					title: 'Quiet UI',
-					body: 'No pop-ups; light and dark themes.'
+					title: 'Clear boundaries',
+					body: 'No pop-ups, granular consent, light and dark themes.'
 				},
 				{
 					num: '04',
 					title: 'Zero tracking',
-					body: 'No site analytics; export or delete app data anytime.'
+					body: 'No site analytics; no app ad tracking; export or delete data anytime.'
 				}
 			]
 		},
@@ -354,13 +399,13 @@ export const en: MessageSchema = {
 				},
 				{
 					year: '2025',
-					title: 'YinYang Agent launched',
-					body: 'Shipped web app with solar-term charting and dual readings.'
+					title: 'Initial web release',
+					body: 'Shipped solar-term charting and Ziping & Mangpai readings.'
 				},
 				{
 					year: '2026',
-					title: '7 languages & new platforms',
-					body: '7 languages and public tiers live; iPhone app & AI links underway.'
+					title: 'YinYang rebuild & multi-platform push',
+					body: 'Isolated rule engine, zero-birth-data AI, and 8 locales; iPhone/iPad and read-only ChatGPT apps underway.'
 				}
 			]
 		}
@@ -371,7 +416,7 @@ export const en: MessageSchema = {
 			description: 'Privacy notice for memenow.xyz.'
 		},
 		hero: {
-			updated: 'UPDATED 2026-11-24',
+			updated: 'UPDATED 2026-12-16',
 			title: 'Privacy Policy',
 			lede: 'No ads or analytics—local display settings only.'
 		},
@@ -379,11 +424,11 @@ export const en: MessageSchema = {
 		summaryPoints: [
 			'No third-party ads or tracking scripts.',
 			'Theme and motion stay in your browser.',
-			'Email privacy@memenow.xyz to export or delete data.'
+			'Withdraw consent, export, or delete inside YinYang, or email privacy@memenow.xyz.'
 		],
 		scope: {
 			title: 'Scope',
-			body: 'Covers public pages on <strong>memenow.xyz</strong> by <strong>memenow LLC</strong>. YinYang Agent has its own in-app privacy policy and data controls.'
+			body: 'Covers public pages on <strong>memenow.xyz</strong> by <strong>memenow LLC</strong>. YinYang has its own in-app privacy notice, consent toggles, and export or deletion controls.'
 		},
 		data: {
 			title: 'Local settings & logs',
@@ -401,24 +446,24 @@ export const en: MessageSchema = {
 			description: 'Terms of use for memenow.xyz.'
 		},
 		hero: {
-			updated: 'UPDATED 2026-11-24',
+			updated: 'UPDATED 2026-12-16',
 			title: 'Terms of Use',
-			lede: 'Scope, cultural reference notice, and reading rights.'
+			lede: 'Scope, adult eligibility, cultural reference notice, and reading rights.'
 		},
 		summaryTitle: 'Summary',
 		summaryPoints: [
-			'BaZi content is cultural reference, not medical, legal, or financial advice.',
-			'Your personal readings remain yours to keep and share non-commercially.',
+			'YinYang accounts are for adults only; BaZi content is cultural reference, not medical, legal, or financial advice.',
+			'Your personal readings, Portraits, and active period reports are for your personal reading and non-commercial sharing.',
 			'Contact hello@memenow.xyz or support@memenow.xyz.'
 		],
 		scope: {
 			title: 'Scope',
-			body: 'Covers public pages on <strong>memenow.xyz</strong> by <strong>memenow LLC</strong>. YinYang Agent has separate product terms and refund rules.'
+			body: 'Covers public pages on <strong>memenow.xyz</strong> by <strong>memenow LLC</strong>. YinYang has separate product terms, eligibility requirements, and refund rules.'
 		},
 		disclaimer: {
 			title: 'Cultural reference & AI',
 			p1: 'Four Pillars and Five Elements content draws on traditional culture for personal reflection and <strong>does not replace medical, psychological, legal, or financial advice</strong>.',
-			p2: 'Readings combine chart facts with AI writing, make no promises about future events, and leave real-world decisions to you.'
+			p2: 'Readings combine rule-based chart facts with optional AI writing, make no promises about future events, and leave real-world decisions to you.'
 		},
 		warranty: {
 			title: 'As is',
@@ -430,8 +475,8 @@ export const en: MessageSchema = {
 		},
 		ip: {
 			title: 'Rights',
-			p1: '“memenow” and “YinYang Agent” marks and design belong to memenow LLC.',
-			p2: 'Personal readings and Full Reports you generate remain yours to read, save, and share non-commercially.'
+			p1: '“memenow” and “YinYang” marks and design belong to memenow LLC.',
+			p2: 'Personal readings, Portraits, and active period reports you generate in YinYang are yours to read, save, and share non-commercially.'
 		},
 		law: {
 			title: 'Governing law',

@@ -48,7 +48,7 @@ export function getFooterSections(locale: Locale, common: CommonCopy): FooterSec
 			links: [
 				{ label: common.home, href: `/${locale}` },
 				{ label: common.products, href: `/${locale}/products` },
-				{ label: 'YinYang Agent', href: `/${locale}/products/yinyang` },
+				{ label: 'YinYang', href: `/${locale}/products/yinyang` },
 				{ label: common.company, href: `/${locale}/company` }
 			]
 		},

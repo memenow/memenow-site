@@ -301,7 +301,7 @@
 	background: var(--accent-soft);
 }
 
-/* ── Tier grid (5-tier YinYang Agent value ladder) ──── */
+/* ── Tier grid (5-tier YinYang value ladder) ──── */
 
 .c-tier-grid {
 	display: grid;

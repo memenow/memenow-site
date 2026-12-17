@@ -11,7 +11,7 @@
 	const messages = useMessages();
 	const t = $derived(messages().products);
 	const catalog = $derived(messages().catalog);
-	const tiers = $derived(buildTierItems(locale(), catalog));
+	const tiers = $derived(buildTierItems(catalog));
 </script>
 
 <svelte:head>
@@ -27,7 +27,7 @@
 	{#snippet cta()}
 		<div class="c-chapter__actions">
 			<ArtifactCta
-				href={yinyangAppHref(locale())}
+				href={yinyangAppHref()}
 				variant="outline"
 				size="lg"
 				rel="noopener noreferrer"
@@ -59,7 +59,7 @@
 
 		<div class="c-chapter__actions">
 			<ArtifactCta
-				href={yinyangAppHref(locale())}
+				href={yinyangAppHref()}
 				variant="outline"
 				size="lg"
 				rel="noopener noreferrer"
@@ -80,7 +80,7 @@
 	{#snippet cta()}
 		<div class="c-chapter__actions">
 			<ArtifactCta
-				href={yinyangAppHref(locale(), '/pricing')}
+				href={yinyangAppHref()}
 				variant="outline"
 				size="lg"
 				rel="noopener noreferrer"
@@ -90,11 +90,11 @@
 			</ArtifactCta>
 			<a
 				class="c-chapter__more-link"
-				href={yinyangAppHref(locale(), '/library')}
+				href={yinyangAppHref('sample')}
 				rel="noopener noreferrer"
 				target="_blank"
 			>
-				{t.plans.libraryLink} →
+				{t.plans.sampleLink} →
 			</a>
 		</div>
 	{/snippet}
