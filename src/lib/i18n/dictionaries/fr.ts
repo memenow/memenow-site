@@ -324,7 +324,7 @@ export const fr: MessageSchema = {
 				{
 					num: '03',
 					title: 'Séparation adulte et tutelle',
-					body: 'Comptes réservés aux adultes ; les profils de tutelle validés reçoivent uniquement des notes de soin par règles, sans IA, partage ni app externe.'
+					body: 'Comptes réservés aux adultes ; les profils de tutelle validés reçoivent uniquement des notes d’accompagnement par règles, sans IA, partage ni app externe.'
 				},
 				{
 					num: '04',

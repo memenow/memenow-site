@@ -306,9 +306,10 @@
 .c-tier-grid {
 	display: grid;
 	width: 100%;
-	/* 340px min-track yields a balanced 3+2 desktop rhythm (3 entry/base tiers
-	   on row 1, Full Report + Monthly Member on row 2), 2 columns on tablet,
-	   and 1 column on narrow phones without an orphan single-card row. */
+	/* 340px min-track yields a balanced 3+2 desktop rhythm (Base Account,
+	   Profile Credit Pack, and One-Time Unlock on row 1; Monthly and Annual
+	   Membership on row 2), 2 columns on tablet, and 1 column on narrow phones
+	   without an orphan single-card row. */
 	grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
 	gap: var(--spacing-6);
 	margin-top: clamp(1.5rem, 3vh, 2.5rem);

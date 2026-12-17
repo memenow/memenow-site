@@ -59,7 +59,7 @@ export function switchLocalePath(pathname: string, search: string, target: Local
 /**
  * Map one BCP 47 language tag to a supported locale, or null. Chinese follows
  * the script first (an explicit `Hans` wins, even in Taiwan), then the region
- * (`TW` / `HK` / `MO` → Traditional) — the same rule as yinyang-agent-ui.
+ * (`TW` / `HK` / `MO` → Traditional).
  */
 export function resolveLanguageTag(tag: string): Locale | null {
 	const [base = '', ...subtags] = tag.trim().toLowerCase().split('-');

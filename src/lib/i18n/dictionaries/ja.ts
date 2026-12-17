@@ -45,7 +45,7 @@ export const ja: MessageSchema = {
 			freeBase: {
 				badge: '基本無料',
 				title: '基本アカウント',
-				summary: '本命の基礎レポートと日々の時序。',
+				summary: '本命の基礎レポートと日々のリズム。',
 				features: [
 					'本人基礎レポート（序と本命4章）と日主カード',
 					'設定タイムゾーンでの今日と7日間のリズム',
@@ -101,7 +101,7 @@ export const ja: MessageSchema = {
 			ios: {
 				statusLabel: '開発中',
 				title: 'iPhone・iPad アプリ',
-				body: 'ネイティブアプリ。Apple サインイン、アプリ内課金、ローカル・プッシュ通知、背景プライバシー保護に対応。'
+				body: 'ネイティブアプリ。Apple サインイン、アプリ内課金、ローカル・プッシュ通知、バックグラウンド時のプライバシーカバーに対応。'
 			},
 			chatgpt: {
 				statusLabel: '開発中',
@@ -116,7 +116,7 @@ export const ja: MessageSchema = {
 			description: '独立してパーソナル AI 製品を開発する memenow LLC。代表作 YinYang。',
 			ogTitle: 'memenow — あなたを理解する AI パートナー',
 			ogDescription:
-				'YinYang：節気と候補命式の算出、多段階の時序、2人の鑑定、プライバシー分離対話。'
+				'YinYang：節気と候補命式の算出、多段階の時運、2人の鑑定、プライバシー分離対話。'
 		},
 		hero: {
 			title: 'あなたを理解する AI パートナー',
@@ -129,7 +129,7 @@ export const ja: MessageSchema = {
 				{
 					num: '01',
 					title: 'ルール計算を優先',
-					body: '独立した計算エンジンで四柱と時序を算出し、出生時刻が不明なまま推測しない。'
+					body: '独立した計算エンジンで四柱と時運を算出し、出生時刻が不明なまま推測しない。'
 				},
 				{
 					num: '02',
@@ -139,13 +139,13 @@ export const ja: MessageSchema = {
 				{
 					num: '03',
 					title: 'プライバシー主権',
-					body: '追跡ゼロ・項目別同意。生辰は執筆モデルへ渡さず、随時出力・削除が可能。'
+					body: '追跡ゼロ・項目別同意。出生情報は執筆モデルへ渡さず、随時出力・削除が可能。'
 				}
 			]
 		},
 		flagship: {
 			title: 'YinYang',
-			kicker: '四柱排盤 · 多段階の時序 · プライバシー分離対話',
+			kicker: '四柱排盤 · 多段階の時運 · プライバシー分離対話',
 			meta: 'yinyang.memenow.xyz · 8言語地域',
 			pillars: [
 				{
@@ -166,7 +166,7 @@ export const ja: MessageSchema = {
 				{
 					num: '04',
 					title: 'プライバシー分離と汎用通知',
-					body: '生辰や過去フィードバックは AI 執筆モデルへ送信しない。ロック画面通知に鑑定内容を出さない。'
+					body: '出生情報や過去フィードバックは AI 執筆モデルへ送信しない。ロック画面通知に鑑定内容を出さない。'
 				}
 			],
 			cta: 'YinYang を開く',
@@ -177,7 +177,7 @@ export const ja: MessageSchema = {
 			items: [
 				{
 					num: '無料',
-					title: '基礎レポートと日々の時序',
+					title: '基礎レポートと日々のリズム',
 					body: '本命4章・日主カード・今日と7日間のリズム・AI 質問3回とローカル回答が無料。'
 				},
 				{
@@ -210,7 +210,7 @@ export const ja: MessageSchema = {
 		yinyang: {
 			title: 'YinYang',
 			status: '公開中 · 8言語地域',
-			summary: '四柱と大運で節目をたどり、日々の時序とあわせてプライバシー分離環境で対話する。',
+			summary: '四柱と大運で節目をたどり、日々のリズムとあわせてプライバシー分離環境で対話する。',
 			tags: ['節気と候補命式', '本命と大運・年運', '2人の鑑定と深掘り', 'プライバシー分離対話'],
 			primaryCta: 'アプリを開く',
 			detailLink: '製品と方法'
@@ -225,13 +225,13 @@ export const ja: MessageSchema = {
 		meta: {
 			title: 'YinYang — memenow',
 			description:
-				'生まれた日から今日までをひもとく：節気と候補命式、多段階の時序、2人の鑑定、プライバシー分離対話。',
+				'生まれた日から今日までをひもとく：節気と候補命式、多段階の時運、2人の鑑定、プライバシー分離対話。',
 			ogTitle: 'YinYang — 生まれた日から、今日までをひもとく',
-			ogDescription: '節気と候補命式、子平・盲派の二根拠、多段階の時序、プライバシー分離対話。'
+			ogDescription: '節気と候補命式、子平・盲派の二根拠、多段階の時運、プライバシー分離対話。'
 		},
 		hero: {
 			title: '生まれた日から、今日までをひもとく',
-			lede: '節気と候補命式、子平・盲派の二根拠、多段階の時序、2人の鑑定、プライバシー分離対話。',
+			lede: '節気と候補命式、子平・盲派の二根拠、多段階の時運、2人の鑑定、プライバシー分離対話。',
 			primaryCta: 'YinYang を開く',
 			secondaryCta: 'プランと料金'
 		},
@@ -245,7 +245,7 @@ export const ja: MessageSchema = {
 				},
 				{
 					num: '02',
-					title: '本命と多段階の時序',
+					title: '本命と多段階の時運',
 					body: '無料の序・本命4章と20種の日主カード。大運・年運・月運からタイムゾーン別の7日間リズムと返信下書きまで接続。'
 				},
 				{
@@ -256,7 +256,7 @@ export const ja: MessageSchema = {
 				{
 					num: '04',
 					title: '対話・音声入力・汎用通知',
-					body: '命式や時序に沿って質問でき、音声文字起こしを下書き編集後に送信。ロック画面に鑑定内容を出さない定時リマインダーに対応。'
+					body: '命式や時運に沿って質問でき、音声文字起こしを下書き編集後に送信。ロック画面に鑑定内容を出さない定時リマインダーに対応。'
 				}
 			]
 		},
@@ -281,7 +281,7 @@ export const ja: MessageSchema = {
 					{
 						feature: 'プライバシー分離',
 						generic: '生年月日や会話全文を外部モデルへ直接送信',
-						yinyang: '生辰と過去フィードバックを執筆モデルへ渡さず、定型境界はローカル応答'
+						yinyang: '出生情報と過去フィードバックを執筆モデルへ渡さず、定型境界はローカル応答'
 					},
 					{
 						feature: '時間尺度',
@@ -301,7 +301,7 @@ export const ja: MessageSchema = {
 			items: [
 				{
 					num: '01',
-					title: 'モデルへ生辰を渡さない',
+					title: 'モデルへ出生情報を渡さない',
 					body: '生の生年月日、座標、過去フィードバックは AI 執筆モデルへ送信せず、推論ログや共有キャッシュを残さない。'
 				},
 				{
@@ -394,7 +394,7 @@ export const ja: MessageSchema = {
 				{
 					year: '2026',
 					title: 'YinYang 再構築とマルチ展開',
-					body: '独立排盤・生辰非送信 AI 分離・8言語地域対応を整備し、iPhone/iPad と ChatGPT 閲覧専用連携を開発中。'
+					body: '独立排盤・出生情報非送信 AI 分離・8言語地域対応を整備し、iPhone/iPad と ChatGPT 閲覧専用連携を開発中。'
 				}
 			]
 		}

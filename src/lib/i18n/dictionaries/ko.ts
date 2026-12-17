@@ -45,7 +45,7 @@ export const ko: MessageSchema = {
 			freeBase: {
 				badge: '기본 무료',
 				title: '기본 계정',
-				summary: '본인 기초 리포트와 일상 시서.',
+				summary: '본인 기초 리포트와 일상 리듬.',
 				features: [
 					'본인 기초 리포트(서문·원국 4장) 및 일간 카드',
 					'선택 시간대 기준 오늘과 7일 리듬',
@@ -115,8 +115,7 @@ export const ko: MessageSchema = {
 			title: 'memenow — 당신을 이해하는 AI 동반자',
 			description: '개인 AI 제품을 독립 개발하는 memenow LLC. 대표작 YinYang.',
 			ogTitle: 'memenow — 당신을 이해하는 AI 동반자',
-			ogDescription:
-				'YinYang: 절기·후보 명식 배반, 다척도 시서, 두 명식 비교, 프라이버시 분리 대화.'
+			ogDescription: 'YinYang: 절기·후보 명식 배반, 다층 시운, 두 명식 비교, 프라이버시 분리 대화.'
 		},
 		hero: {
 			title: '당신을 이해하는 AI 동반자',
@@ -129,7 +128,7 @@ export const ko: MessageSchema = {
 				{
 					num: '01',
 					title: '규칙 기반 계산',
-					body: '독립 엔진이 사주와 시서를 계산하며, 출생 시각이 불확실할 때 억지로 추측하지 않습니다.'
+					body: '독립 엔진이 사주와 시운을 계산하며, 출생 시각이 불확실할 때 억지로 추측하지 않습니다.'
 				},
 				{
 					num: '02',
@@ -145,7 +144,7 @@ export const ko: MessageSchema = {
 		},
 		flagship: {
 			title: 'YinYang',
-			kicker: '사주 배반 · 다척도 시서 · 프라이버시 분리 대화',
+			kicker: '사주 배반 · 다층 시운 · 프라이버시 분리 대화',
 			meta: 'yinyang.memenow.xyz · 8개 언어 지역',
 			pillars: [
 				{
@@ -177,7 +176,7 @@ export const ko: MessageSchema = {
 			items: [
 				{
 					num: '무료',
-					title: '기초 리포트와 일상 시서',
+					title: '기초 리포트와 일상 리듬',
 					body: '원국 4장, 일간 카드, 오늘·7일 리듬, AI 질문 3회 및 로컬 규칙 응답 무료.'
 				},
 				{
@@ -211,7 +210,7 @@ export const ko: MessageSchema = {
 			title: 'YinYang',
 			status: '운영 중 · 8개 언어 지역',
 			summary:
-				'사주와 대운으로 전환점을 짚고, 일상 시서에 맞춰 프라이버시가 분리된 공간에서 대화합니다.',
+				'사주와 대운으로 전환점을 짚고, 일상 리듬에 맞춰 프라이버시가 분리된 공간에서 대화합니다.',
 			tags: ['절기·후보 명식', '원국·대운·세운', '두 명식 비교·심층', '프라이버시 분리 대화'],
 			primaryCta: '앱 열기',
 			detailLink: '제품 및 방법'
@@ -226,13 +225,13 @@ export const ko: MessageSchema = {
 		meta: {
 			title: 'YinYang — memenow',
 			description:
-				'태어난 날부터 오늘의 나까지: 절기·후보 명식, 다척도 시서, 두 명식 비교, 프라이버시 분리 대화.',
+				'태어난 날부터 오늘의 나까지: 절기·후보 명식, 다층 시운, 두 명식 비교, 프라이버시 분리 대화.',
 			ogTitle: 'YinYang — 태어난 날부터 오늘의 나까지',
-			ogDescription: '절기·후보 명식 배반, 자평·맹파 이중 근거, 다척도 시서, 프라이버시 분리 대화.'
+			ogDescription: '절기·후보 명식 배반, 자평·맹파 이중 근거, 다층 시운, 프라이버시 분리 대화.'
 		},
 		hero: {
 			title: '태어난 날부터 오늘의 나까지',
-			lede: '절기·후보 명식 배반, 자평·맹파 이중 근거, 다척도 시서, 두 명식 비교, 프라이버시 분리 대화.',
+			lede: '절기·후보 명식 배반, 자평·맹파 이중 근거, 다층 시운, 두 명식 비교, 프라이버시 분리 대화.',
 			primaryCta: 'YinYang 열기',
 			secondaryCta: '플랜 및 요금'
 		},
@@ -246,7 +245,7 @@ export const ko: MessageSchema = {
 				},
 				{
 					num: '02',
-					title: '원국과 다척도 시서',
+					title: '원국과 다층 시운',
 					body: '무료 서문·원국 4장과 20종 일간 카드. 대운·세운·월운과 시간대별 7일 리듬, 미전송 답장 초안을 연결.'
 				},
 				{
@@ -257,7 +256,7 @@ export const ko: MessageSchema = {
 				{
 					num: '04',
 					title: '대화·음성 받아쓰기·일반 알림',
-					body: '명식과 시서를 근거로 질문하고 음성 받아쓰기를 초안으로 편집. 잠금 화면에 해석 내용이 없는 정시 알림 제공.'
+					body: '명식과 시운을 근거로 질문하고 음성 받아쓰기를 초안으로 편집. 잠금 화면에 해석 내용이 없는 정시 알림 제공.'
 				}
 			]
 		},

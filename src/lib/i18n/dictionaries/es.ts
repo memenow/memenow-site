@@ -261,7 +261,7 @@ export const es: MessageSchema = {
 				},
 				{
 					num: '03',
-					title: 'Lecturas profundas y en pareja',
+					title: 'Lecturas profundas y conjuntas',
 					body: 'Lecturas mensuales de Trabajo, Finanzas, Amor y Energía, además de lectura conjunta con permiso mutuo y perfiles de otros adultos.'
 				},
 				{
@@ -292,7 +292,7 @@ export const es: MessageSchema = {
 					{
 						feature: 'Privacidad',
 						generic: 'Envía fecha natal y chats enteros a modelos externos',
-						yinyang: 'Datos natales y feedback del pasado fuera del modelo; reglas locales primero'
+						yinyang: 'Datos natales y notas del pasado fuera del modelo; reglas locales primero'
 					},
 					{
 						feature: 'Escalas',
@@ -324,7 +324,7 @@ export const es: MessageSchema = {
 				{
 					num: '03',
 					title: 'Separación adulto y tutela',
-					body: 'Las cuentas son solo para adultos; los perfiles de tutela aprobados reciben guías por reglas y quedan aislados de IA, tarjetas y apps externas.'
+					body: 'Las cuentas son solo para adultos; los perfiles de tutela aprobados reciben guías por reglas y quedan aislados de IA, opciones para compartir y apps externas.'
 				},
 				{
 					num: '04',

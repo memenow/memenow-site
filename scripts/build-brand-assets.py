@@ -146,7 +146,7 @@ def write_site_manifest() -> None:
     }
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'site.webmanifest').write_text(
-        json.dumps(manifest, indent=2) + '\n', encoding='utf-8'
+        json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8'
     )
 
 

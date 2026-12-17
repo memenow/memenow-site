@@ -47,7 +47,7 @@ export const en: MessageSchema = {
 				title: 'Base Account',
 				summary: 'Personal birth-chart report and daily rhythm.',
 				features: [
-					'Introduction, 4 birth-chart chapters, and Portrait preview',
+					'Introduction, 4 birth-chart chapters, and Day Master Portrait',
 					'Today and 7-day timing in your selected time zone',
 					'3 free AI turns on your chart plus rule-based local answers'
 				],
@@ -181,7 +181,7 @@ export const en: MessageSchema = {
 				{
 					num: 'Free',
 					title: 'Base report & daily timing',
-					body: '4 birth-chart chapters, Portrait preview, daily/weekly rhythm, 3 AI turns, and local rule-based answers.'
+					body: '4 birth-chart chapters, Day Master Portrait, daily/weekly rhythm, 3 AI turns, and local rule-based answers.'
 				},
 				{
 					num: 'Paid',
