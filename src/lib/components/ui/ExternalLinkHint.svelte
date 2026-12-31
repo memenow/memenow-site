@@ -2,9 +2,9 @@
 	let { label }: { label: string } = $props();
 </script>
 
-<span class="c-external-hint" aria-hidden="true">↗</span><span class="l-sr-only"
-	>{` (${label})`}</span
->
+<span class="c-external-hint" aria-hidden="true">↗</span><span class="l-sr-only">
+	{` (${label})`}
+</span>
 
 <style>
 	.c-external-hint {
